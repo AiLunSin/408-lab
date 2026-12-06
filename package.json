@@ -1,6 +1,7 @@
 {
   "name": "cs408-lab",
   "private": true,
+  "license": "MIT",
   "version": "0.1.0",
   "type": "module",
   "description": "408 实践学习平台 — 做中学（learn by building）",
