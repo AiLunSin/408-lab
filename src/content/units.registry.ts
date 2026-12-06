@@ -1,0 +1,730 @@
+import { stackUnit } from './stackUnit';
+import { queueUnit } from './queueUnit';
+import { bracketUnit } from './bracketUnit';
+import { circularQueueUnit } from './circularQueueUnit';
+import { cacheUnit } from './cacheUnit';
+import { lruUnit } from './lruUnit';
+import { tcpCongestionUnit } from './tcpCongestionUnit';
+import { binarySearchUnit } from './binarySearchUnit';
+import { bubbleSortUnit } from './bubbleSortUnit';
+import { quickSortUnit } from './quickSortUnit';
+import { insertionSortUnit } from './insertionSortUnit';
+import { heapSortUnit } from './heapSortUnit';
+import { treeTraversalUnit } from './treeTraversalUnit';
+import { bfsUnit } from './bfsUnit';
+import { dfsUnit } from './dfsUnit';
+import { mergeSortUnit } from './mergeSortUnit';
+import { fcfsUnit } from './fcfsUnit';
+import { selectionSortUnit } from './selectionSortUnit';
+import { cacheAssocUnit } from './cacheAssocUnit';
+import { subnetUnit } from './subnetUnit';
+import { shellSortUnit } from './shellSortUnit';
+import { sstfUnit } from './sstfUnit';
+import { kmpNextUnit } from './kmpNextUnit';
+import { bankerUnit } from './bankerUnit';
+import { huffmanUnit } from './huffmanUnit';
+import { hrrnUnit } from './hrrnUnit';
+import { topologicalSortUnit } from './topologicalSortUnit';
+import { dijkstraUnit } from './dijkstraUnit';
+import { roundRobinUnit } from './roundRobinUnit';
+import { firstFitUnit } from './firstFitUnit';
+import { bitStuffingUnit } from './bitStuffingUnit';
+import { ieee754Unit } from './ieee754Unit';
+import { kruskalUnit } from './kruskalUnit';
+import { fatChainUnit } from './fatChainUnit';
+import { hashChainUnit } from './hashChainUnit';
+import { radixSortUnit } from './radixSortUnit';
+import { twosComplementUnit } from './twosComplementUnit';
+import { semaphoreUnit } from './semaphoreUnit';
+import { tcpHandshakeUnit } from './tcpHandshakeUnit';
+import { mergeSortedUnit } from './mergeSortedUnit';
+import { primUnit } from './primUnit';
+import { baseConvertUnit } from './baseConvertUnit';
+import { pagingUnit } from './pagingUnit';
+import { crcUnit } from './crcUnit';
+import { cidrUnit } from './cidrUnit';
+import { floydUnit } from './floydUnit';
+import { bstUnit } from './bstUnit';
+import { signedAddOverflowUnit } from './signedAddOverflowUnit';
+import { scanDiskUnit } from './scanDiskUnit';
+import { hammingUnit } from './hammingUnit';
+import { cdmaUnit } from './cdmaUnit';
+import { kmpNextvalUnit } from './kmpNextvalUnit';
+import { treeReconstructUnit } from './treeReconstructUnit';
+import { cacheAmatUnit } from './cacheAmatUnit';
+import { scheduleMetricsUnit } from './scheduleMetricsUnit';
+import { nyquistUnit } from './nyquistUnit';
+import { ipClassUnit } from './ipClassUnit';
+import { matrixCompressUnit } from './matrixCompressUnit';
+import { cpuTimeUnit } from './cpuTimeUnit';
+import { bitmapUnit } from './bitmapUnit';
+import { shannonUnit } from './shannonUnit';
+import { csmaCdFrameUnit } from './csmaCdFrameUnit';
+import { completeTreeUnit } from './completeTreeUnit';
+import { hashAslUnit } from './hashAslUnit';
+import { memoryExpandUnit } from './memoryExpandUnit';
+import { pipelinePerfUnit } from './pipelinePerfUnit';
+import { demandPagingUnit } from './demandPagingUnit';
+import { delayBdpUnit } from './delayBdpUnit';
+import { timeComplexityUnit } from './timeComplexityUnit';
+import { sequentialSearchUnit } from './sequentialSearchUnit';
+import { mipsUnit } from './mipsUnit';
+import { processStateUnit } from './processStateUnit';
+import { baudBitrateUnit } from './baudBitrateUnit';
+import { longestPrefixUnit } from './longestPrefixUnit';
+import { seqInsertUnit } from './seqInsertUnit';
+import { seqDeleteUnit } from './seqDeleteUnit';
+import { treeNodeCountUnit } from './treeNodeCountUnit';
+import { manchesterUnit } from './manchesterUnit';
+import { encapsulationUnit } from './encapsulationUnit';
+import { linkedListInsertDeleteUnit } from './linkedListInsertDeleteUnit';
+import { treeArrayIndexUnit } from './treeArrayIndexUnit';
+import { expandOpcodeUnit } from './expandOpcodeUnit';
+import { producerConsumerUnit } from './producerConsumerUnit';
+import { slidingWindowUnit } from './slidingWindowUnit';
+import { httpRequestLineUnit } from './httpRequestLineUnit';
+import { arrayAddressUnit } from './arrayAddressUnit';
+import { bfMatchUnit } from './bfMatchUnit';
+import { inorderTraversalUnit } from './inorderTraversalUnit';
+import { busBandwidthUnit } from './busBandwidthUnit';
+import { addressRelocationUnit } from './addressRelocationUnit';
+import { throughputUnit } from './throughputUnit';
+import { treePostorderUnit } from './treePostorderUnit';
+import { treeLevelOrderUnit } from './treeLevelOrderUnit';
+import { removeAllXUnit } from './removeAllXUnit';
+import { diskAccessUnit } from './diskAccessUnit';
+import { dmaUnit } from './dmaUnit';
+import { gbnUnit } from './gbnUnit';
+import { binaryTreePropsUnit } from './binaryTreePropsUnit';
+import { graphCompleteUnit } from './graphCompleteUnit';
+import { multiModuleMemoryUnit } from './multiModuleMemoryUnit';
+import { indexAllocationUnit } from './indexAllocationUnit';
+import { tdmUnit } from './tdmUnit';
+import { ethernetFrameUnit } from './ethernetFrameUnit';
+import { keyPathUnit } from './keyPathUnit';
+import { distanceVectorUnit } from './distanceVectorUnit';
+import { huffmanCodeUnit } from './huffmanCodeUnit';
+import { avlRotateUnit } from './avlRotateUnit';
+import { selectiveRepeatUnit } from './selectiveRepeatUnit';
+import { segmentAddressUnit } from './segmentAddressUnit';
+import { dramRefreshUnit } from './dramRefreshUnit';
+import { complexityOrderUnit } from './complexityOrderUnit';
+import { linkedListBuildUnit } from './linkedListBuildUnit';
+import { pageAddressUnit } from './pageAddressUnit';
+import { interruptExceptionUnit } from './interruptExceptionUnit';
+import { stopWaitUnit } from './stopWaitUnit';
+import { tcpFastRecoveryUnit } from './tcpFastRecoveryUnit';
+import { arpUnit } from './arpUnit';
+import { tcpFourWayUnit } from './tcpFourWayUnit';
+import { addressingModeUnit } from './addressingModeUnit';
+import { memoryCapacityUnit } from './memoryCapacityUnit';
+import { inodeUnit } from './inodeUnit';
+import { adjacencyMatrixUnit } from './adjacencyMatrixUnit';
+import { treeForestBinaryUnit } from './treeForestBinaryUnit';
+import { searchAslUnit } from './searchAslUnit';
+import { floatFormatUnit } from './floatFormatUnit';
+import { tlbUnit } from './tlbUnit';
+import { mutexUnit } from './mutexUnit';
+import { switchLearningUnit } from './switchLearningUnit';
+import { adjacencyListUnit } from './adjacencyListUnit';
+import { doubleLinkedListUnit } from './doubleLinkedListUnit';
+import { instructionFormatUnit } from './instructionFormatUnit';
+import { pipelineHazardUnit } from './pipelineHazardUnit';
+import { interruptIoUnit } from './interruptIoUnit';
+import { appProtocolPortUnit } from './appProtocolPortUnit';
+import { sortComparisonUnit } from './sortComparisonUnit';
+import { ipv4HeaderUnit } from './ipv4HeaderUnit';
+import { linkedListSearchUnit } from './linkedListSearchUnit';
+import { hashConceptUnit } from './hashConceptUnit';
+import { machineNumberUnit } from './machineNumberUnit';
+import { pipelineConceptUnit } from './pipelineConceptUnit';
+import { kernelModeUnit } from './kernelModeUnit';
+import { udpUnit } from './udpUnit';
+import { linkedListHeadUnit } from './linkedListHeadUnit';
+import { binaryLinkedStorageUnit } from './binaryLinkedStorageUnit';
+import { mstConceptUnit } from './mstConceptUnit';
+import { registerFetchUnit } from './registerFetchUnit';
+import { readerWriterUnit } from './readerWriterUnit';
+import { tcpFlowControlUnit } from './tcpFlowControlUnit';
+import { bTreeKeysUnit } from './bTreeKeysUnit';
+import { treeTermsUnit } from './treeTermsUnit';
+import { floatAlignUnit } from './floatAlignUnit';
+import { busBandwidthCalcUnit } from './busBandwidthCalcUnit';
+import { deadlockUnit } from './deadlockUnit';
+import { ripUpdateUnit } from './ripUpdateUnit';
+import { sortPassUnit } from './sortPassUnit';
+import { cacheLocalityUnit } from './cacheLocalityUnit';
+import { diningPhilosophersUnit } from './diningPhilosophersUnit';
+import { linkStateRoutingUnit } from './linkStateRoutingUnit';
+import { osiModelUnit } from './osiModelUnit';
+import { binaryTreeShapesUnit } from './binaryTreeShapesUnit';
+import { seqListAddressUnit } from './seqListAddressUnit';
+import { kmpIdeaUnit } from './kmpIdeaUnit';
+import { memoryHierarchyUnit } from './memoryHierarchyUnit';
+import { syscallUnit } from './syscallUnit';
+import { fiveLayerUnit } from './fiveLayerUnit';
+import { portDemuxUnit } from './portDemuxUnit';
+import { ciscRiscUnit } from './ciscRiscUnit';
+import { threadModelUnit } from './threadModelUnit';
+import { seqVsLinkedUnit } from './seqVsLinkedUnit';
+import { csmaCaUnit } from './csmaCaUnit';
+import { tcpIpModelUnit } from './tcpIpModelUnit';
+import { instructionCycleUnit } from './instructionCycleUnit';
+import { algorithmTraitsUnit } from './algorithmTraitsUnit';
+import { memoryCpuConnectionUnit } from './memoryCpuConnectionUnit';
+import { ioModeCompareUnit } from './ioModeCompareUnit';
+import { virtualMemoryUnit } from './virtualMemoryUnit';
+import { ospfUnit } from './ospfUnit';
+import { dnsResolutionUnit } from './dnsResolutionUnit';
+import { tcpHeaderUnit } from './tcpHeaderUnit';
+import { collisionBroadcastDomainUnit } from './collisionBroadcastDomainUnit';
+import { sortStabilityUnit } from './sortStabilityUnit';
+import { pipelineBranchUnit } from './pipelineBranchUnit';
+import { dmaTransferUnit } from './dmaTransferUnit';
+import { pcbOrgUnit } from './pcbOrgUnit';
+import { tcpSegmentSeqUnit } from './tcpSegmentSeqUnit';
+import { dnsHierarchyUnit } from './dnsHierarchyUnit';
+import { linearListUnit } from './linearListUnit';
+import { storageStructureUnit } from './storageStructureUnit';
+import { vonNeumannUnit } from './vonNeumannUnit';
+import { osCharacteristicsUnit } from './osCharacteristicsUnit';
+import { tcpUdpCompareUnit } from './tcpUdpCompareUnit';
+import { icmpUnit } from './icmpUnit';
+import { dsLogicalStructureUnit } from './dsLogicalStructureUnit';
+import { coSramUnit } from './coSramUnit';
+import { coProgramQueryUnit } from './coProgramQueryUnit';
+import { osProcessConceptUnit } from './osProcessConceptUnit';
+import { cnDataLinkFunctionUnit } from './cnDataLinkFunctionUnit';
+import { cnHttpProtocolUnit } from './cnHttpProtocolUnit';
+import { dsDataConceptUnit } from './dsDataConceptUnit';
+import { coHardwareUnit } from './coHardwareUnit';
+import { coCpuStructureUnit } from './coCpuStructureUnit';
+import { osConceptUnit } from './osConceptUnit';
+import { cnNetworkConceptUnit } from './cnNetworkConceptUnit';
+import { cnEmailSmtpUnit } from './cnEmailSmtpUnit';
+import { coWorkProcessUnit } from './coWorkProcessUnit';
+import { coDataPathUnit } from './coDataPathUnit';
+import { coMicroprogramUnit } from './coMicroprogramUnit';
+import { coExceptionInterruptUnit } from './coExceptionInterruptUnit';
+import { cnFlowControlUnit } from './cnFlowControlUnit';
+import { cnNetworkLayerUnit } from './cnNetworkLayerUnit';
+import { coIoInterfaceUnit } from './coIoInterfaceUnit';
+import { coInterruptFlowUnit } from './coInterruptFlowUnit';
+import { cnLayeringUnit } from './cnLayeringUnit';
+import { cnLanEthernetUnit } from './cnLanEthernetUnit';
+import { cnRouterUnit } from './cnRouterUnit';
+import { dsUnionFindUnit } from './dsUnionFindUnit';
+import { dsBlockSearchUnit } from './dsBlockSearchUnit';
+import { coShiftCodeUnit } from './coShiftCodeUnit';
+import { coAmdahlUnit } from './coAmdahlUnit';
+import { osClockUnit } from './osClockUnit';
+import { cnRttEstimateUnit } from './cnRttEstimateUnit';
+import { dsBinaryInsertUnit } from './dsBinaryInsertUnit';
+import { coParityUnit } from './coParityUnit';
+import { coCacheWriteUnit } from './coCacheWriteUnit';
+import { osProcessThreadUnit } from './osProcessThreadUnit';
+import { osBufferUnit } from './osBufferUnit';
+import { cnNatUnit } from './cnNatUnit';
+import { dsSharedStackUnit } from './dsSharedStackUnit';
+import { dsStaticLinkedListUnit } from './dsStaticLinkedListUnit';
+import { dsDequeUnit } from './dsDequeUnit';
+import { dsCircularListUnit } from './dsCircularListUnit';
+import { coSignMagnitudeUnit } from './coSignMagnitudeUnit';
+import { coCacheReplaceUnit } from './coCacheReplaceUnit';
+import { osWorkingSetUnit } from './osWorkingSetUnit';
+import { cnIpv6Unit } from './cnIpv6Unit';
+import { dsSparseMatrixUnit } from './dsSparseMatrixUnit';
+import { dsHashModUnit } from './dsHashModUnit';
+import { coHammingCodeUnit } from './coHammingCodeUnit';
+import { coCacheFullyAssocUnit } from './coCacheFullyAssocUnit';
+import { osDeadlockDetectUnit } from './osDeadlockDetectUnit';
+import { cnTcpStateUnit } from './cnTcpStateUnit';
+import { dsSlidingWindowUnit } from './dsSlidingWindowUnit';
+import { dsRecursionUnit } from './dsRecursionUnit';
+import { coCrcUnit } from './coCrcUnit';
+import { coRaidUnit } from './coRaidUnit';
+import { osSegPageUnit } from './osSegPageUnit';
+import { cnModulationUnit } from './cnModulationUnit';
+import { dsSpaceComplexityUnit } from './dsSpaceComplexityUnit';
+import { dsThreadedTreeUnit } from './dsThreadedTreeUnit';
+import { coFixedPointMulUnit } from './coFixedPointMulUnit';
+import { osMlfqUnit } from './osMlfqUnit';
+import { cnFdmUnit } from './cnFdmUnit';
+import { cnDhcpUnit } from './cnDhcpUnit';
+import { dsGraphAppUnit } from './dsGraphAppUnit';
+import { dsExternalSortUnit } from './dsExternalSortUnit';
+import { coTypeConvertUnit } from './coTypeConvertUnit';
+import { coInterruptMaskUnit } from './coInterruptMaskUnit';
+import { osUserKernelUnit } from './osUserKernelUnit';
+import { cnBgpUnit } from './cnBgpUnit';
+import { kmpComplexityUnit } from './kmpComplexityUnit';
+import { bPlusTreeUnit } from './bPlusTreeUnit';
+import { coRangeOverflowUnit } from './coRangeOverflowUnit';
+import { coSuperscalarUnit } from './coSuperscalarUnit';
+import { osPageAllocUnit } from './osPageAllocUnit';
+import { cnChannelDivisionUnit } from './cnChannelDivisionUnit';
+import { dsTreeAppUnit } from './dsTreeAppUnit';
+import { coAluUnit } from './coAluUnit';
+import { coBusTimingUnit } from './coBusTimingUnit';
+import { osMemoryProtectUnit } from './osMemoryProtectUnit';
+import { osDirStructureUnit } from './osDirStructureUnit';
+import { cnWdmUnit } from './cnWdmUnit';
+import { dsLinkedStackUnit } from './dsLinkedStackUnit';
+import { dsSeqSearchAslUnit } from './dsSeqSearchAslUnit';
+import { coOnesComplementUnit } from './coOnesComplementUnit';
+import { coMicroInstrUnit } from './coMicroInstrUnit';
+import { osDeadlockPreventUnit } from './osDeadlockPreventUnit';
+import { cnPppHdlcUnit } from './cnPppHdlcUnit';
+import { dsLinkedQueueUnit } from './dsLinkedQueueUnit';
+import { dsStringOpsUnit } from './dsStringOpsUnit';
+import { coInstrWordLengthUnit } from './coInstrWordLengthUnit';
+import { osFixedPartitionUnit } from './osFixedPartitionUnit';
+import { osPollingUnit } from './osPollingUnit';
+import { cnIpMulticastUnit } from './cnIpMulticastUnit';
+import { dsTreeForestTraversalUnit } from './dsTreeForestTraversalUnit';
+import { coCallStackUnit } from './coCallStackUnit';
+import { coBusArbitrationUnit } from './coBusArbitrationUnit';
+import { osMonitorCondUnit } from './osMonitorCondUnit';
+import { osFileShareUnit } from './osFileShareUnit';
+import { cnTokenRingUnit } from './cnTokenRingUnit';
+import { dsOrthogonalListUnit } from './dsOrthogonalListUnit';
+import { dsFixedStringStoreUnit } from './dsFixedStringStoreUnit';
+import { coRestoringDivisionUnit } from './coRestoringDivisionUnit';
+import { osProcessControlUnit } from './osProcessControlUnit';
+import { osContiguousAllocUnit } from './osContiguousAllocUnit';
+import { cnMailProtocolUnit } from './cnMailProtocolUnit';
+import { dsAdjMultiUnit } from './dsAdjMultiUnit';
+import { coIsaUnit } from './coIsaUnit';
+import { osScheduleTimeUnit } from './osScheduleTimeUnit';
+import { osFileOpenTableUnit } from './osFileOpenTableUnit';
+import { cnConnOrientedUnit } from './cnConnOrientedUnit';
+import { cnFtpUnit } from './cnFtpUnit';
+import { cnServiceSapUnit } from './cnServiceSapUnit';
+import { cnP2pUnit } from './cnP2pUnit';
+import { coHl2MachineUnit } from './coHl2MachineUnit';
+import { coHardwiredUnit } from './coHardwiredUnit';
+import { coFlynnUnit } from './coFlynnUnit';
+import { osChannelUnit } from './osChannelUnit';
+import { osKernelArchUnit } from './osKernelArchUnit';
+import { osModularExoUnit } from './osModularExoUnit';
+import { osDiskMgmtUnit } from './osDiskMgmtUnit';
+import { cnMobileIpUnit } from './cnMobileIpUnit';
+import { cnVpnTunnelUnit } from './cnVpnTunnelUnit';
+import { dsAdtUnit } from './dsAdtUnit';
+import { coSystemHierarchyUnit } from './coSystemHierarchyUnit';
+import { coMemoryCategoryUnit } from './coMemoryCategoryUnit';
+import { osFunctionUnit } from './osFunctionUnit';
+import { osSpoolingUnit } from './osSpoolingUnit';
+import { cnAppLayerUnit } from './cnAppLayerUnit';
+import { coVirtualMemoryUnit } from './coVirtualMemoryUnit';
+import { coIoPortUnit } from './coIoPortUnit';
+import { osLoadLinkUnit } from './osLoadLinkUnit';
+import { osFileLogicUnit } from './osFileLogicUnit';
+import { osIoSoftwareUnit } from './osIoSoftwareUnit';
+import { cnParityCheckUnit } from './cnParityCheckUnit';
+import { coClockCycleUnit } from './coClockCycleUnit';
+import { coBusClassifyUnit } from './coBusClassifyUnit';
+import { coDisplayUnit } from './coDisplayUnit';
+import { osFileSystemBasicUnit } from './osFileSystemBasicUnit';
+import { osScheduleLevelUnit } from './osScheduleLevelUnit';
+import { cnStaticDynamicRouteUnit } from './cnStaticDynamicRouteUnit';
+import { coDiskPrinterUnit } from './coDiskPrinterUnit';
+import { coSsdUnit } from './coSsdUnit';
+import { coBusStandardUnit } from './coBusStandardUnit';
+import { cnCommModeUnit } from './cnCommModeUnit';
+import { cnErrorControlUnit } from './cnErrorControlUnit';
+import { coHardwiredMicroCompareUnit } from './coHardwiredMicroCompareUnit';
+import { dsAlgorithmDesignUnit } from './dsAlgorithmDesignUnit';
+import { coRomTypeUnit } from './coRomTypeUnit';
+import { coBusTransactionUnit } from './coBusTransactionUnit';
+import { osDevelopmentUnit } from './osDevelopmentUnit';
+import { cnWiredMediaUnit } from './cnWiredMediaUnit';
+import { cnPhysicalDeviceUnit } from './cnPhysicalDeviceUnit';
+import { coSoftwareClassUnit } from './coSoftwareClassUnit';
+import { coInstructionTypeUnit } from './coInstructionTypeUnit';
+import { coDualPortRamUnit } from './coDualPortRamUnit';
+import { osIoDeviceClassUnit } from './osIoDeviceClassUnit';
+import { cnNetworkClassUnit } from './cnNetworkClassUnit';
+import { cnPhysLayerFeatureUnit } from './cnPhysLayerFeatureUnit';
+import { coComputerHistoryUnit } from './coComputerHistoryUnit';
+import { coBusConceptUnit } from './coBusConceptUnit';
+import { coIoSystemUnit } from './coIoSystemUnit';
+import { cnStandardOrgUnit } from './cnStandardOrgUnit';
+import { cnWirelessMediaUnit } from './cnWirelessMediaUnit';
+import generatedRaw from './generatedUnits.json';
+import type { UnitContent } from './types';
+
+// 学习单元注册表：手工精单元 + 自动生成的基础单元（覆盖其余全部考点）。
+export interface UnitMeta {
+  unit: UnitContent;
+  topicIds: string[];
+}
+
+const HAND: UnitMeta[] = [
+  { unit: stackUnit, topicIds: ['C-DS-03-01', 'C-DS-03-02'] },
+  { unit: queueUnit, topicIds: ['C-DS-03-06'] },
+  { unit: bracketUnit, topicIds: ['C-DS-03-05'] },
+  { unit: circularQueueUnit, topicIds: ['C-DS-03-07'] },
+  { unit: cacheUnit, topicIds: ['C-CO-03-11'] },
+  { unit: lruUnit, topicIds: ['C-OS-03-11'] },
+  { unit: tcpCongestionUnit, topicIds: ['C-CN-05-08'] },
+  { unit: binarySearchUnit, topicIds: ['C-DS-07-03'] },
+  { unit: bubbleSortUnit, topicIds: ['C-DS-08-05'] },
+  { unit: quickSortUnit, topicIds: ['C-DS-08-06'] },
+  { unit: insertionSortUnit, topicIds: ['C-DS-08-02'] },
+  { unit: heapSortUnit, topicIds: ['C-DS-08-08'] },
+  { unit: treeTraversalUnit, topicIds: ['C-DS-05-08'] },
+  { unit: bfsUnit, topicIds: ['C-DS-06-06'] },
+  { unit: dfsUnit, topicIds: ['C-DS-06-07'] },
+  { unit: mergeSortUnit, topicIds: ['C-DS-08-09'] },
+  { unit: fcfsUnit, topicIds: ['C-OS-02-10'] },
+  { unit: selectionSortUnit, topicIds: ['C-DS-08-07'] },
+  { unit: cacheAssocUnit, topicIds: ['C-CO-03-13'] },
+  { unit: subnetUnit, topicIds: ['C-CN-04-08'] },
+  { unit: shellSortUnit, topicIds: ['C-DS-08-04'] },
+  { unit: sstfUnit, topicIds: ['C-OS-05-08'] },
+  { unit: kmpNextUnit, topicIds: ['C-DS-04-05'] },
+  { unit: bankerUnit, topicIds: ['C-OS-02-22'] },
+  { unit: huffmanUnit, topicIds: ['C-DS-05-16'] },
+  { unit: hrrnUnit, topicIds: ['C-OS-02-11'] },
+  { unit: topologicalSortUnit, topicIds: ['C-DS-06-13'] },
+  { unit: dijkstraUnit, topicIds: ['C-DS-06-11'] },
+  { unit: roundRobinUnit, topicIds: ['C-OS-02-12'] },
+  { unit: firstFitUnit, topicIds: ['C-OS-03-05'] },
+  { unit: bitStuffingUnit, topicIds: ['C-CN-03-02'] },
+  { unit: ieee754Unit, topicIds: ['C-CO-02-11'] },
+  { unit: kruskalUnit, topicIds: ['C-DS-06-10'] },
+  { unit: fatChainUnit, topicIds: ['C-OS-04-06'] },
+  { unit: hashChainUnit, topicIds: ['C-DS-07-11'] },
+  { unit: radixSortUnit, topicIds: ['C-DS-08-10'] },
+  { unit: twosComplementUnit, topicIds: ['C-CO-02-05'] },
+  { unit: semaphoreUnit, topicIds: ['C-OS-02-15'] },
+  { unit: tcpHandshakeUnit, topicIds: ['C-CN-05-04'] },
+  { unit: mergeSortedUnit, topicIds: ['C-DS-02-14'] },
+  { unit: primUnit, topicIds: ['C-DS-06-09'] },
+  { unit: baseConvertUnit, topicIds: ['C-CO-02-01'] },
+  { unit: pagingUnit, topicIds: ['C-OS-03-06'] },
+  { unit: crcUnit, topicIds: ['C-CN-03-05'] },
+  { unit: cidrUnit, topicIds: ['C-CN-04-09'] },
+  { unit: floydUnit, topicIds: ['C-DS-06-12'] },
+  { unit: bstUnit, topicIds: ['C-DS-07-05'] },
+  { unit: signedAddOverflowUnit, topicIds: ['C-CO-02-07'] },
+  { unit: scanDiskUnit, topicIds: ['C-OS-05-09'] },
+  { unit: hammingUnit, topicIds: ['C-CN-03-06'] },
+  { unit: cdmaUnit, topicIds: ['C-CN-02-13'] },
+  { unit: kmpNextvalUnit, topicIds: ['C-DS-04-06'] },
+  { unit: treeReconstructUnit, topicIds: ['C-DS-05-12'] },
+  { unit: cacheAmatUnit, topicIds: ['C-CO-03-16'] },
+  { unit: scheduleMetricsUnit, topicIds: ['C-OS-02-09'] },
+  { unit: nyquistUnit, topicIds: ['C-CN-02-04'] },
+  { unit: ipClassUnit, topicIds: ['C-CN-04-07'] },
+  { unit: matrixCompressUnit, topicIds: ['C-DS-03-11'] },
+  { unit: cpuTimeUnit, topicIds: ['C-CO-01-07'] },
+  { unit: bitmapUnit, topicIds: ['C-OS-04-09'] },
+  { unit: shannonUnit, topicIds: ['C-CN-02-05'] },
+  { unit: csmaCdFrameUnit, topicIds: ['C-CN-03-13'] },
+  { unit: completeTreeUnit, topicIds: ['C-DS-05-05'] },
+  { unit: hashAslUnit, topicIds: ['C-DS-07-12'] },
+  { unit: memoryExpandUnit, topicIds: ['C-CO-03-06'] },
+  { unit: pipelinePerfUnit, topicIds: ['C-CO-05-14'] },
+  { unit: demandPagingUnit, topicIds: ['C-OS-03-10'] },
+  { unit: delayBdpUnit, topicIds: ['C-CN-01-04'] },
+  { unit: timeComplexityUnit, topicIds: ['C-DS-01-07'] },
+  { unit: sequentialSearchUnit, topicIds: ['C-DS-07-02'] },
+  { unit: mipsUnit, topicIds: ['C-CO-01-08'] },
+  { unit: processStateUnit, topicIds: ['C-OS-02-02'] },
+  { unit: baudBitrateUnit, topicIds: ['C-CN-02-03'] },
+  { unit: longestPrefixUnit, topicIds: ['C-CN-04-02'] },
+  { unit: seqInsertUnit, topicIds: ['C-DS-02-03'] },
+  { unit: seqDeleteUnit, topicIds: ['C-DS-02-04'] },
+  { unit: treeNodeCountUnit, topicIds: ['C-DS-05-02'] },
+  { unit: manchesterUnit, topicIds: ['C-CN-02-06'] },
+  { unit: encapsulationUnit, topicIds: ['C-CN-01-09'] },
+  { unit: linkedListInsertDeleteUnit, topicIds: ['C-DS-02-08'] },
+  { unit: treeArrayIndexUnit, topicIds: ['C-DS-05-06'] },
+  { unit: expandOpcodeUnit, topicIds: ['C-CO-04-02'] },
+  { unit: producerConsumerUnit, topicIds: ['C-OS-02-17'] },
+  { unit: slidingWindowUnit, topicIds: ['C-CN-03-11'] },
+  { unit: httpRequestLineUnit, topicIds: ['C-CN-06-09'] },
+  { unit: arrayAddressUnit, topicIds: ['C-DS-03-10'] },
+  { unit: bfMatchUnit, topicIds: ['C-DS-04-03'] },
+  { unit: inorderTraversalUnit, topicIds: ['C-DS-05-09'] },
+  { unit: busBandwidthUnit, topicIds: ['C-CO-06-03'] },
+  { unit: addressRelocationUnit, topicIds: ['C-OS-03-02'] },
+  { unit: throughputUnit, topicIds: ['C-CN-01-03'] },
+  { unit: treePostorderUnit, topicIds: ['C-DS-05-10'] },
+  { unit: treeLevelOrderUnit, topicIds: ['C-DS-05-11'] },
+  { unit: removeAllXUnit, topicIds: ['C-DS-02-15'] },
+  { unit: diskAccessUnit, topicIds: ['C-CO-03-20'] },
+  { unit: dmaUnit, topicIds: ['C-OS-05-04'] },
+  { unit: gbnUnit, topicIds: ['C-CN-03-09'] },
+  { unit: binaryTreePropsUnit, topicIds: ['C-DS-05-04'] },
+  { unit: graphCompleteUnit, topicIds: ['C-DS-06-01'] },
+  { unit: multiModuleMemoryUnit, topicIds: ['C-CO-03-09'] },
+  { unit: indexAllocationUnit, topicIds: ['C-OS-04-07'] },
+  { unit: tdmUnit, topicIds: ['C-CN-02-11'] },
+  { unit: ethernetFrameUnit, topicIds: ['C-CN-03-17'] },
+  { unit: keyPathUnit, topicIds: ['C-DS-06-14'] },
+  { unit: distanceVectorUnit, topicIds: ['C-CN-04-04'] },
+  { unit: huffmanCodeUnit, topicIds: ['C-DS-05-17'] },
+  { unit: avlRotateUnit, topicIds: ['C-DS-07-06'] },
+  { unit: selectiveRepeatUnit, topicIds: ['C-CN-03-10'] },
+  { unit: segmentAddressUnit, topicIds: ['C-OS-03-07'] },
+  { unit: dramRefreshUnit, topicIds: ['C-CO-03-04'] },
+  { unit: complexityOrderUnit, topicIds: ['C-DS-01-08'] },
+  { unit: linkedListBuildUnit, topicIds: ['C-DS-02-09'] },
+  { unit: pageAddressUnit, topicIds: ['C-CO-03-18'] },
+  { unit: interruptExceptionUnit, topicIds: ['C-OS-01-06'] },
+  { unit: stopWaitUnit, topicIds: ['C-CN-03-08'] },
+  { unit: tcpFastRecoveryUnit, topicIds: ['C-CN-05-09'] },
+  { unit: arpUnit, topicIds: ['C-CN-04-11'] },
+  { unit: tcpFourWayUnit, topicIds: ['C-CN-05-05'] },
+  { unit: addressingModeUnit, topicIds: ['C-CO-04-04'] },
+  { unit: memoryCapacityUnit, topicIds: ['C-CO-01-09'] },
+  { unit: inodeUnit, topicIds: ['C-OS-04-04'] },
+  { unit: adjacencyMatrixUnit, topicIds: ['C-DS-06-02'] },
+  { unit: treeForestBinaryUnit, topicIds: ['C-DS-05-14'] },
+  { unit: searchAslUnit, topicIds: ['C-DS-07-01'] },
+  { unit: floatFormatUnit, topicIds: ['C-CO-02-10'] },
+  { unit: tlbUnit, topicIds: ['C-CO-03-19'] },
+  { unit: mutexUnit, topicIds: ['C-OS-02-14'] },
+  { unit: switchLearningUnit, topicIds: ['C-CN-03-18'] },
+  { unit: adjacencyListUnit, topicIds: ['C-DS-06-03'] },
+  { unit: doubleLinkedListUnit, topicIds: ['C-DS-02-10'] },
+  { unit: instructionFormatUnit, topicIds: ['C-CO-04-01'] },
+  { unit: pipelineHazardUnit, topicIds: ['C-CO-05-12'] },
+  { unit: interruptIoUnit, topicIds: ['C-OS-05-03'] },
+  { unit: appProtocolPortUnit, topicIds: ['C-CN-06-10'] },
+  { unit: sortComparisonUnit, topicIds: ['C-DS-08-12'] },
+  { unit: ipv4HeaderUnit, topicIds: ['C-CN-04-06'] },
+  { unit: linkedListSearchUnit, topicIds: ['C-DS-02-07'] },
+  { unit: hashConceptUnit, topicIds: ['C-DS-07-09'] },
+  { unit: machineNumberUnit, topicIds: ['C-CO-02-02'] },
+  { unit: pipelineConceptUnit, topicIds: ['C-CO-05-11'] },
+  { unit: kernelModeUnit, topicIds: ['C-OS-01-05'] },
+  { unit: udpUnit, topicIds: ['C-CN-05-02'] },
+  { unit: linkedListHeadUnit, topicIds: ['C-DS-02-06'] },
+  { unit: binaryLinkedStorageUnit, topicIds: ['C-DS-05-07'] },
+  { unit: mstConceptUnit, topicIds: ['C-DS-06-08'] },
+  { unit: registerFetchUnit, topicIds: ['C-CO-05-02'] },
+  { unit: readerWriterUnit, topicIds: ['C-OS-02-18'] },
+  { unit: tcpFlowControlUnit, topicIds: ['C-CN-05-07'] },
+  { unit: bTreeKeysUnit, topicIds: ['C-DS-07-07'] },
+  { unit: treeTermsUnit, topicIds: ['C-DS-05-01'] },
+  { unit: floatAlignUnit, topicIds: ['C-CO-02-12'] },
+  { unit: busBandwidthCalcUnit, topicIds: ['C-CO-06-08'] },
+  { unit: deadlockUnit, topicIds: ['C-OS-02-20'] },
+  { unit: ripUpdateUnit, topicIds: ['C-CN-04-15'] },
+  { unit: sortPassUnit, topicIds: ['C-DS-08-13'] },
+  { unit: cacheLocalityUnit, topicIds: ['C-CO-03-10'] },
+  { unit: diningPhilosophersUnit, topicIds: ['C-OS-02-19'] },
+  { unit: linkStateRoutingUnit, topicIds: ['C-CN-04-05'] },
+  { unit: osiModelUnit, topicIds: ['C-CN-01-06'] },
+  { unit: binaryTreeShapesUnit, topicIds: ['C-DS-05-03'] },
+  { unit: seqListAddressUnit, topicIds: ['C-DS-02-02'] },
+  { unit: kmpIdeaUnit, topicIds: ['C-DS-04-04'] },
+  { unit: memoryHierarchyUnit, topicIds: ['C-CO-03-01'] },
+  { unit: syscallUnit, topicIds: ['C-OS-01-07'] },
+  { unit: fiveLayerUnit, topicIds: ['C-CN-01-08'] },
+  { unit: portDemuxUnit, topicIds: ['C-CN-05-01'] },
+  { unit: ciscRiscUnit, topicIds: ['C-CO-04-06'] },
+  { unit: threadModelUnit, topicIds: ['C-OS-02-05'] },
+  { unit: seqVsLinkedUnit, topicIds: ['C-DS-02-13'] },
+  { unit: csmaCaUnit, topicIds: ['C-CN-03-14'] },
+  { unit: tcpIpModelUnit, topicIds: ['C-CN-01-07'] },
+  { unit: instructionCycleUnit, topicIds: ['C-CO-05-03'] },
+  { unit: algorithmTraitsUnit, topicIds: ['C-DS-01-05'] },
+  { unit: memoryCpuConnectionUnit, topicIds: ['C-CO-03-07'] },
+  { unit: ioModeCompareUnit, topicIds: ['C-CO-07-10'] },
+  { unit: virtualMemoryUnit, topicIds: ['C-OS-03-09'] },
+  { unit: ospfUnit, topicIds: ['C-CN-04-16'] },
+  { unit: dnsResolutionUnit, topicIds: ['C-CN-06-04'] },
+  { unit: tcpHeaderUnit, topicIds: ['C-CN-05-03'] },
+  { unit: collisionBroadcastDomainUnit, topicIds: ['C-CN-03-19'] },
+  { unit: sortStabilityUnit, topicIds: ['C-DS-08-01'] },
+  { unit: pipelineBranchUnit, topicIds: ['C-CO-05-13'] },
+  { unit: dmaTransferUnit, topicIds: ['C-CO-07-07'] },
+  { unit: pcbOrgUnit, topicIds: ['C-OS-02-03'] },
+  { unit: tcpSegmentSeqUnit, topicIds: ['C-CN-05-06'] },
+  { unit: dnsHierarchyUnit, topicIds: ['C-CN-06-03'] },
+  { unit: linearListUnit, topicIds: ['C-DS-02-01'] },
+  { unit: storageStructureUnit, topicIds: ['C-DS-01-03'] },
+  { unit: vonNeumannUnit, topicIds: ['C-CO-01-03'] },
+  { unit: osCharacteristicsUnit, topicIds: ['C-OS-01-02'] },
+  { unit: tcpUdpCompareUnit, topicIds: ['C-CN-05-12'] },
+  { unit: icmpUnit, topicIds: ['C-CN-04-13'] },
+  { unit: dsLogicalStructureUnit, topicIds: ['C-DS-01-02'] },
+  { unit: coSramUnit, topicIds: ['C-CO-03-03'] },
+  { unit: coProgramQueryUnit, topicIds: ['C-CO-07-04'] },
+  { unit: osProcessConceptUnit, topicIds: ['C-OS-02-01'] },
+  { unit: cnDataLinkFunctionUnit, topicIds: ['C-CN-03-01'] },
+  { unit: cnHttpProtocolUnit, topicIds: ['C-CN-06-08'] },
+  { unit: dsDataConceptUnit, topicIds: ['C-DS-01-01'] },
+  { unit: coHardwareUnit, topicIds: ['C-CO-01-04'] },
+  { unit: coCpuStructureUnit, topicIds: ['C-CO-05-01'] },
+  { unit: osConceptUnit, topicIds: ['C-OS-01-01'] },
+  { unit: cnNetworkConceptUnit, topicIds: ['C-CN-01-01'] },
+  { unit: cnEmailSmtpUnit, topicIds: ['C-CN-06-06'] },
+  { unit: coWorkProcessUnit, topicIds: ['C-CO-01-06'] },
+  { unit: coDataPathUnit, topicIds: ['C-CO-05-05'] },
+  { unit: coMicroprogramUnit, topicIds: ['C-CO-05-07'] },
+  { unit: coExceptionInterruptUnit, topicIds: ['C-CO-05-10'] },
+  { unit: cnFlowControlUnit, topicIds: ['C-CN-03-07'] },
+  { unit: cnNetworkLayerUnit, topicIds: ['C-CN-04-01'] },
+  { unit: coIoInterfaceUnit, topicIds: ['C-CO-07-02'] },
+  { unit: coInterruptFlowUnit, topicIds: ['C-CO-07-05'] },
+  { unit: cnLayeringUnit, topicIds: ['C-CN-01-05'] },
+  { unit: cnLanEthernetUnit, topicIds: ['C-CN-03-16'] },
+  { unit: cnRouterUnit, topicIds: ['C-CN-04-20'] },
+  { unit: dsUnionFindUnit, topicIds: ['C-DS-05-18'] },
+  { unit: dsBlockSearchUnit, topicIds: ['C-DS-07-04'] },
+  { unit: coShiftCodeUnit, topicIds: ['C-CO-02-06'] },
+  { unit: coAmdahlUnit, topicIds: ['C-CO-01-10'] },
+  { unit: osClockUnit, topicIds: ['C-OS-03-12'] },
+  { unit: cnRttEstimateUnit, topicIds: ['C-CN-05-10'] },
+  { unit: dsBinaryInsertUnit, topicIds: ['C-DS-08-03'] },
+  { unit: coParityUnit, topicIds: ['C-CO-02-14'] },
+  { unit: coCacheWriteUnit, topicIds: ['C-CO-03-15'] },
+  { unit: osProcessThreadUnit, topicIds: ['C-OS-02-06'] },
+  { unit: osBufferUnit, topicIds: ['C-OS-05-07'] },
+  { unit: cnNatUnit, topicIds: ['C-CN-04-10'] },
+  { unit: dsSharedStackUnit, topicIds: ['C-DS-03-03'] },
+  { unit: dsStaticLinkedListUnit, topicIds: ['C-DS-02-12'] },
+  { unit: dsDequeUnit, topicIds: ['C-DS-03-09'] },
+  { unit: dsCircularListUnit, topicIds: ['C-DS-02-11'] },
+  { unit: coSignMagnitudeUnit, topicIds: ['C-CO-02-03'] },
+  { unit: coCacheReplaceUnit, topicIds: ['C-CO-03-14'] },
+  { unit: osWorkingSetUnit, topicIds: ['C-OS-03-13'] },
+  { unit: cnIpv6Unit, topicIds: ['C-CN-04-14'] },
+  { unit: dsSparseMatrixUnit, topicIds: ['C-DS-03-12'] },
+  { unit: dsHashModUnit, topicIds: ['C-DS-07-10'] },
+  { unit: coHammingCodeUnit, topicIds: ['C-CO-02-15'] },
+  { unit: coCacheFullyAssocUnit, topicIds: ['C-CO-03-12'] },
+  { unit: osDeadlockDetectUnit, topicIds: ['C-OS-02-23'] },
+  { unit: cnTcpStateUnit, topicIds: ['C-CN-05-11'] },
+  { unit: dsSlidingWindowUnit, topicIds: ['C-DS-03-13'] },
+  { unit: dsRecursionUnit, topicIds: ['C-DS-01-10'] },
+  { unit: coCrcUnit, topicIds: ['C-CO-02-16'] },
+  { unit: coRaidUnit, topicIds: ['C-CO-03-21'] },
+  { unit: osSegPageUnit, topicIds: ['C-OS-03-08'] },
+  { unit: cnModulationUnit, topicIds: ['C-CN-02-07'] },
+  { unit: dsSpaceComplexityUnit, topicIds: ['C-DS-01-09'] },
+  { unit: dsThreadedTreeUnit, topicIds: ['C-DS-05-13'] },
+  { unit: coFixedPointMulUnit, topicIds: ['C-CO-02-08'] },
+  { unit: osMlfqUnit, topicIds: ['C-OS-02-13'] },
+  { unit: cnFdmUnit, topicIds: ['C-CN-02-10'] },
+  { unit: cnDhcpUnit, topicIds: ['C-CN-04-12'] },
+  { unit: dsGraphAppUnit, topicIds: ['C-DS-06-15'] },
+  { unit: dsExternalSortUnit, topicIds: ['C-DS-08-11'] },
+  { unit: coTypeConvertUnit, topicIds: ['C-CO-02-13'] },
+  { unit: coInterruptMaskUnit, topicIds: ['C-CO-07-06'] },
+  { unit: osUserKernelUnit, topicIds: ['C-OS-01-10'] },
+  { unit: cnBgpUnit, topicIds: ['C-CN-04-17'] },
+  { unit: kmpComplexityUnit, topicIds: ['C-DS-04-07'] },
+  { unit: bPlusTreeUnit, topicIds: ['C-DS-07-08'] },
+  { unit: coRangeOverflowUnit, topicIds: ['C-CO-02-18'] },
+  { unit: coSuperscalarUnit, topicIds: ['C-CO-05-15'] },
+  { unit: osPageAllocUnit, topicIds: ['C-OS-03-14'] },
+  { unit: cnChannelDivisionUnit, topicIds: ['C-CN-03-12'] },
+  { unit: dsTreeAppUnit, topicIds: ['C-DS-05-19'] },
+  { unit: coAluUnit, topicIds: ['C-CO-02-17'] },
+  { unit: coBusTimingUnit, topicIds: ['C-CO-06-05'] },
+  { unit: osMemoryProtectUnit, topicIds: ['C-OS-03-03'] },
+  { unit: osDirStructureUnit, topicIds: ['C-OS-04-03'] },
+  { unit: cnWdmUnit, topicIds: ['C-CN-02-12'] },
+  { unit: dsLinkedStackUnit, topicIds: ['C-DS-03-04'] },
+  { unit: dsSeqSearchAslUnit, topicIds: ['C-DS-02-05'] },
+  { unit: coOnesComplementUnit, topicIds: ['C-CO-02-04'] },
+  { unit: coMicroInstrUnit, topicIds: ['C-CO-05-08'] },
+  { unit: osDeadlockPreventUnit, topicIds: ['C-OS-02-21'] },
+  { unit: cnPppHdlcUnit, topicIds: ['C-CN-03-20'] },
+  { unit: dsLinkedQueueUnit, topicIds: ['C-DS-03-08'] },
+  { unit: dsStringOpsUnit, topicIds: ['C-DS-04-01'] },
+  { unit: coInstrWordLengthUnit, topicIds: ['C-CO-04-03'] },
+  { unit: osFixedPartitionUnit, topicIds: ['C-OS-03-04'] },
+  { unit: osPollingUnit, topicIds: ['C-OS-05-02'] },
+  { unit: cnIpMulticastUnit, topicIds: ['C-CN-04-18'] },
+  { unit: dsTreeForestTraversalUnit, topicIds: ['C-DS-05-15'] },
+  { unit: coCallStackUnit, topicIds: ['C-CO-04-09'] },
+  { unit: coBusArbitrationUnit, topicIds: ['C-CO-06-06'] },
+  { unit: osMonitorCondUnit, topicIds: ['C-OS-02-16'] },
+  { unit: osFileShareUnit, topicIds: ['C-OS-04-10'] },
+  { unit: cnTokenRingUnit, topicIds: ['C-CN-03-15'] },
+  { unit: dsOrthogonalListUnit, topicIds: ['C-DS-06-04'] },
+  { unit: dsFixedStringStoreUnit, topicIds: ['C-DS-04-02'] },
+  { unit: coRestoringDivisionUnit, topicIds: ['C-CO-02-09'] },
+  { unit: osProcessControlUnit, topicIds: ['C-OS-02-04'] },
+  { unit: osContiguousAllocUnit, topicIds: ['C-OS-04-05'] },
+  { unit: cnMailProtocolUnit, topicIds: ['C-CN-06-07'] },
+  { unit: dsAdjMultiUnit, topicIds: ['C-DS-06-05'] },
+  { unit: coIsaUnit, topicIds: ['C-CO-04-08'] },
+  { unit: osScheduleTimeUnit, topicIds: ['C-OS-02-08'] },
+  { unit: osFileOpenTableUnit, topicIds: ['C-OS-04-08'] },
+  { unit: cnConnOrientedUnit, topicIds: ['C-CN-01-11'] },
+  { unit: cnFtpUnit, topicIds: ['C-CN-06-05'] },
+  { unit: cnServiceSapUnit, topicIds: ['C-CN-01-10'] },
+  { unit: cnP2pUnit, topicIds: ['C-CN-06-02'] },
+  { unit: coHl2MachineUnit, topicIds: ['C-CO-04-07'] },
+  { unit: coHardwiredUnit, topicIds: ['C-CO-05-06'] },
+  { unit: coFlynnUnit, topicIds: ['C-CO-05-16'] },
+  { unit: osChannelUnit, topicIds: ['C-OS-05-05'] },
+  { unit: osKernelArchUnit, topicIds: ['C-OS-01-08'] },
+  { unit: osModularExoUnit, topicIds: ['C-OS-01-09'] },
+  { unit: osDiskMgmtUnit, topicIds: ['C-OS-05-11'] },
+  { unit: cnMobileIpUnit, topicIds: ['C-CN-04-19'] },
+  { unit: cnVpnTunnelUnit, topicIds: ['C-CN-04-21'] },
+  { unit: dsAdtUnit, topicIds: ['C-DS-01-04'] },
+  { unit: coSystemHierarchyUnit, topicIds: ['C-CO-01-02'] },
+  { unit: coMemoryCategoryUnit, topicIds: ['C-CO-03-02'] },
+  { unit: osFunctionUnit, topicIds: ['C-OS-01-03'] },
+  { unit: osSpoolingUnit, topicIds: ['C-OS-05-10'] },
+  { unit: cnAppLayerUnit, topicIds: ['C-CN-06-01'] },
+  { unit: coVirtualMemoryUnit, topicIds: ['C-CO-03-17'] },
+  { unit: coIoPortUnit, topicIds: ['C-CO-07-03'] },
+  { unit: osLoadLinkUnit, topicIds: ['C-OS-03-01'] },
+  { unit: osFileLogicUnit, topicIds: ['C-OS-04-02'] },
+  { unit: osIoSoftwareUnit, topicIds: ['C-OS-05-06'] },
+  { unit: cnParityCheckUnit, topicIds: ['C-CN-03-04'] },
+  { unit: coClockCycleUnit, topicIds: ['C-CO-05-04'] },
+  { unit: coBusClassifyUnit, topicIds: ['C-CO-06-02'] },
+  { unit: coDisplayUnit, topicIds: ['C-CO-07-08'] },
+  { unit: osFileSystemBasicUnit, topicIds: ['C-OS-04-01'] },
+  { unit: osScheduleLevelUnit, topicIds: ['C-OS-02-07'] },
+  { unit: cnStaticDynamicRouteUnit, topicIds: ['C-CN-04-03'] },
+  { unit: coDiskPrinterUnit, topicIds: ['C-CO-07-09'] },
+  { unit: coSsdUnit, topicIds: ['C-CO-03-22'] },
+  { unit: coBusStandardUnit, topicIds: ['C-CO-06-07'] },
+  { unit: cnCommModeUnit, topicIds: ['C-CN-02-02'] },
+  { unit: cnErrorControlUnit, topicIds: ['C-CN-03-03'] },
+  { unit: coHardwiredMicroCompareUnit, topicIds: ['C-CO-05-09'] },
+  { unit: dsAlgorithmDesignUnit, topicIds: ['C-DS-01-06'] },
+  { unit: coRomTypeUnit, topicIds: ['C-CO-03-05'] },
+  { unit: coBusTransactionUnit, topicIds: ['C-CO-06-04'] },
+  { unit: osDevelopmentUnit, topicIds: ['C-OS-01-04'] },
+  { unit: cnWiredMediaUnit, topicIds: ['C-CN-02-08'] },
+  { unit: cnPhysicalDeviceUnit, topicIds: ['C-CN-02-14'] },
+  { unit: coSoftwareClassUnit, topicIds: ['C-CO-01-05'] },
+  { unit: coInstructionTypeUnit, topicIds: ['C-CO-04-05'] },
+  { unit: coDualPortRamUnit, topicIds: ['C-CO-03-08'] },
+  { unit: osIoDeviceClassUnit, topicIds: ['C-OS-05-01'] },
+  { unit: cnNetworkClassUnit, topicIds: ['C-CN-01-02'] },
+  { unit: cnPhysLayerFeatureUnit, topicIds: ['C-CN-02-01'] },
+  { unit: coComputerHistoryUnit, topicIds: ['C-CO-01-01'] },
+  { unit: coBusConceptUnit, topicIds: ['C-CO-06-01'] },
+  { unit: coIoSystemUnit, topicIds: ['C-CO-07-01'] },
+  { unit: cnStandardOrgUnit, topicIds: ['C-CN-01-12'] },
+  { unit: cnWirelessMediaUnit, topicIds: ['C-CN-02-09'] },
+];
+
+const AUTO: UnitMeta[] = (generatedRaw as unknown as UnitContent[]).map((u) => ({
+  unit: u,
+  topicIds: u.syllabus.map((s) => s.syllabusId),
+}));
+
+export const UNITS: UnitMeta[] = [...HAND, ...AUTO];
+
+export const COVERED_TOPICS = new Set<string>(UNITS.flatMap((u) => u.topicIds));
+
+export function findUnit(unitId: string): UnitMeta | undefined {
+  return UNITS.find((u) => u.unit.id === unitId);
+}

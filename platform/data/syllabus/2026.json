@@ -1,0 +1,3746 @@
+{
+  "syllabusVersion": "2026",
+  "generatedAt": "2026-12-04T13:48:56.622Z",
+  "source": "docs/syllabus/*.md",
+  "note": "由 build-syllabus-index.mjs 从 Markdown 知识点表自动生成，请勿手改。",
+  "totals": {
+    "courses": 4,
+    "topics": 354,
+    "byCourse": {
+      "data-structure": 104,
+      "computer-organization": 93,
+      "operating-system": 68,
+      "computer-network": 89
+    }
+  },
+  "courses": [
+    {
+      "courseId": "data-structure",
+      "name": "数据结构",
+      "abbr": "DS",
+      "totalTopics": 104,
+      "chapters": [
+        {
+          "chapterNo": 1,
+          "title": "绪论",
+          "topics": [
+            {
+              "id": "C-DS-01-01",
+              "name": "数据、数据元素、数据项、数据对象、数据结构的定义及相互关系",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用「学生表」举例区分元素/项/对象，写一段注释文档",
+              "note": "数据元素是整体，数据项是不可分割的最小单位；勿把数据对象与数据结构混淆"
+            },
+            {
+              "id": "C-DS-01-02",
+              "name": "逻辑结构分类：线性结构、树形结构、图状结构、集合结构",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "画四种逻辑结构示意图，标注元素间关系",
+              "note": "逻辑结构与存储结构相互独立，同一逻辑结构可有多种存储实现"
+            },
+            {
+              "id": "C-DS-01-03",
+              "name": "存储结构（物理结构）：顺序存储、链式存储、索引存储、散列存储",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "对比四种存储的地址计算方式与访问效率，整理成表",
+              "note": "链式存储逻辑相邻物理不必相邻；索引/散列属于存储方法，不是逻辑结构"
+            },
+            {
+              "id": "C-DS-01-04",
+              "name": "数据类型、抽象数据类型（ADT）的定义与三要素（数据对象、数据关系、基本操作）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用伪代码定义一个 ADT（如 Stack），标注三要素",
+              "note": "ADT 强调「信息隐藏」，与具体实现无关；与 C 语言 struct 不等价"
+            },
+            {
+              "id": "C-DS-01-05",
+              "name": "算法的定义与五大特性：有穷性、确定性、可行性、输入、输出",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "列举反例（死循环、二义性）判断是否满足算法特性",
+              "note": "「程序」不一定满足有穷性；算法必须有零个或多个输入、至少一个输出"
+            },
+            {
+              "id": "C-DS-01-06",
+              "name": "算法设计要求：正确性、可读性、健壮性、高效率与低存储需求",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对同一问题写暴力解与优化解，比较四项指标",
+              "note": "正确性分四层次；可读性与效率可能冲突，需权衡"
+            },
+            {
+              "id": "C-DS-01-07",
+              "name": "时间复杂度：大 O 表示法，语句频度分析，最好/最坏/平均复杂度",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "分析双层/三层循环的频度，手算 LeetCode 1 两数之和暴力 O(n²) 与哈希 O(n)",
+              "note": "只保留最高阶项且忽略系数；嵌套循环相乘、并列循环取最大"
+            },
+            {
+              "id": "C-DS-01-08",
+              "name": "常见复杂度量级排序：O(1)<O(log n)<O(n)<O(n log n)<O(n²)<O(n³)<O(2ⁿ)<O(n!)",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "绘制增长曲线，比较 n=10/100/1000 时的运算量级",
+              "note": "log 默认以 2 为底；指数与阶乘增长不可用于大规模输入"
+            },
+            {
+              "id": "C-DS-01-09",
+              "name": "空间复杂度：原地算法、辅助空间分析（递归栈空间计入）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、算法设计",
+              "practice": "比较递归斐波那契与迭代版本的空间开销；LeetCode 206 递归/迭代空间对比",
+              "note": "递归空间复杂度=递归深度×每层空间；尾递归可优化但 408 仍按栈深计"
+            },
+            {
+              "id": "C-DS-01-10",
+              "name": "递归与递推：递归定义、递归出口、递归调用栈、递归式复杂度估算",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "手写阶乘、汉诺塔、二分查找递归版并推导复杂度",
+              "note": "递归必须有出口；递归深度过大可能栈溢出；主定理仅作了解"
+            }
+          ]
+        },
+        {
+          "chapterNo": 2,
+          "title": "线性表",
+          "topics": [
+            {
+              "id": "C-DS-02-01",
+              "name": "线性表的定义与逻辑特性：有穷序列、唯一前驱/后继（首尾除外）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用自然语言描述线性表 ADT 的 9 个基本操作",
+              "note": "线性表元素同类型、有限、有序；空表也是线性表"
+            },
+            {
+              "id": "C-DS-02-02",
+              "name": "顺序表的存储结构：用连续地址存储，支持随机存取（按位访问 O(1)）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "C 语言实现 SqList 的 Init/Insert/Delete/Locate，配套单元测试",
+              "note": "逻辑相邻即物理相邻；插入需整体后移，注意下标与长度关系"
+            },
+            {
+              "id": "C-DS-02-03",
+              "name": "顺序表插入操作及平均移动次数 n/2，时间复杂度 O(n)",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "推导在 n+1 个位置插入的平均移动次数并手算 n=5",
+              "note": "插入位置范围 1..n+1；从表尾向前移动避免覆盖"
+            },
+            {
+              "id": "C-DS-02-04",
+              "name": "顺序表删除操作及平均移动次数 (n-1)/2，时间复杂度 O(n)",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "推导删除第 i 个元素的移动次数，验证 i=1 与 i=n 的边界",
+              "note": "删除范围 1..n；删除后长度减 1；勿忘记释放或置空被删位置"
+            },
+            {
+              "id": "C-DS-02-05",
+              "name": "顺序表按值查找：平均比较次数 (n+1)/2，O(n)；有序表可折半优化",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "写顺序表查找并统计比较次数；对有序表改用二分",
+              "note": "查找成功与失败 ASL 不同；无序表无法折半"
+            },
+            {
+              "id": "C-DS-02-06",
+              "name": "单链表的结点结构与定义：数据域 + 指针域，头指针与头结点的作用",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "手写 LNode 结构体与头插/尾插建表，LeetCode 707 设计链表",
+              "note": "头结点不存数据、便于统一操作；头指针指向头结点，空表判定 L->next==NULL"
+            },
+            {
+              "id": "C-DS-02-07",
+              "name": "单链表按序号查找与按值查找，时间复杂度 O(n)",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "实现 GetElem 与 LocateElem，处理 i<1 与越界",
+              "note": "单链表不支持随机存取；查找第 i 个需从头走 i 次"
+            },
+            {
+              "id": "C-DS-02-08",
+              "name": "单链表插入与删除：指针修改顺序、前驱查找、边界处理",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "算法设计",
+              "practice": "实现 Insert/Delete；LeetCode 203 移除链表元素、237 删除结点",
+              "note": "插入先连后断；删除需保存前驱并 free；头结点可消除头插特判"
+            },
+            {
+              "id": "C-DS-02-09",
+              "name": "单链表建表：头插法（逆序）与尾插法（保序）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "分别用头插/尾插建表并比较结果顺序，LeetCode 206 反转链表",
+              "note": "头插法结果与输入顺序相反；尾插需维护尾指针，注意初始指向"
+            },
+            {
+              "id": "C-DS-02-10",
+              "name": "双链表：prior/next 双指针，插入删除的四指针操作",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "手写双向链表插入删除，画指针修改顺序图",
+              "note": "插入/删除顺序错会断链；尾结点 next 与头结点 prior 置空"
+            },
+            {
+              "id": "C-DS-02-11",
+              "name": "循环链表：循环单链表与循环双链表，判空与遍历终止条件",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现循环链表判空、尾插、约瑟夫环（LeetCode 剑指 62）",
+              "note": "判空 head->next==head；遍历需以回到头结点为终止，勿用 NULL 判断"
+            },
+            {
+              "id": "C-DS-02-12",
+              "name": "静态链表：用数组模拟链表，next 存数组下标，0 号作头结点",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用数组实现静态链表插入删除，画出空闲链表",
+              "note": "next=-1 表示链尾；插入需从空闲表取结点；不支持动态扩容"
+            },
+            {
+              "id": "C-DS-02-13",
+              "name": "顺序表与链表的比较：存取方式、存储密度、插入删除、空间分配",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "列表对比 O(1) 随机存取 vs O(n) 定位，按场景选型",
+              "note": "顺序表存储密度高但有扩容/移动代价；链表灵活但指针开销大、缓存不友好"
+            },
+            {
+              "id": "C-DS-02-14",
+              "name": "线性表典型应用：合并有序表、就地逆置、去重、找中间结点、判环",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "算法设计",
+              "practice": "LeetCode 21 合并有序链表、83 去重、876 中点、141/142 判环与入环点",
+              "note": "原地算法注意不破坏后续结点；快慢指针判环需先验证空/单结点"
+            },
+            {
+              "id": "C-DS-02-15",
+              "name": "线性表综合算法设计（408 真题风格）：双指针、就地操作、空间 O(1)",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "算法设计",
+              "practice": "练习「删除所有值为 x 的结点」「两表找公共结点」「循环右移」等真题",
+              "note": "算法设计题要求给出思路、代码、复杂度分析；注意边界与鲁棒性"
+            }
+          ]
+        },
+        {
+          "chapterNo": 3,
+          "title": "栈、队列和数组",
+          "topics": [
+            {
+              "id": "C-DS-03-01",
+              "name": "栈的定义与特性：后进先出（LIFO），仅在栈顶插入删除",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用数组/链表各实现一个栈，LeetCode 155 最小栈",
+              "note": "栈是受限线性表；入栈出栈只操作栈顶"
+            },
+            {
+              "id": "C-DS-03-02",
+              "name": "顺序栈：top 指针指向栈顶元素，栈空/栈满判定与上溢下溢",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "实现 push/pop/peek，处理上溢与下溢",
+              "note": "top=-1 表示空栈；入栈先 ++top 再赋值；栈满 top==MaxSize-1"
+            },
+            {
+              "id": "C-DS-03-03",
+              "name": "共享栈：两栈共用一维数组，栈底分设两端，栈满条件 top0+1==top1",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现共享栈的进栈出栈，验证两栈交替操作",
+              "note": "两栈相向增长；栈满判定为 top0+1==top1，空间利用率更高"
+            },
+            {
+              "id": "C-DS-03-04",
+              "name": "链栈：用单链表实现栈，头插法入栈，栈顶在表头",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现链栈 push/pop，比较与顺序栈的差异",
+              "note": "链栈一般无栈满（除内存耗尽）；栈顶指针即头指针"
+            },
+            {
+              "id": "C-DS-03-05",
+              "name": "栈的应用：括号匹配、表达式求值（中缀转后缀）、递归实现、进制转换",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "LeetCode 20 有效括号、150 逆波兰表达式、224 基本计算器",
+              "note": "中缀转后缀遇运算符需按优先级弹栈；括号匹配注意左右配对与最终栈空"
+            },
+            {
+              "id": "C-DS-03-06",
+              "name": "队列的定义与特性：先进先出（FIFO），队尾入队、队头出队",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "实现基本队列，LeetCode 232 用栈实现队列",
+              "note": "队列是受限线性表；入队与出队在不同端"
+            },
+            {
+              "id": "C-DS-03-07",
+              "name": "循环队列：牺牲一个单元法、size 计数法、tag 标记法区分队空队满",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "手写循环队列，验证 (rear+1)%MaxSize==front 判满、rear==front 判空",
+              "note": "三种判满方案勿混用；元素个数 (rear-front+MaxSize)%MaxSize"
+            },
+            {
+              "id": "C-DS-03-08",
+              "name": "链队列：带头结点的链式队列，队头/队尾指针维护",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现链队列入队出队，处理出队后队空时 tail 重置",
+              "note": "出队最后一个元素后需令 tail=front，否则尾指针悬空"
+            },
+            {
+              "id": "C-DS-03-09",
+              "name": "双端队列：两端均可插入删除，输入/输出受限队列的合法性判定",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "判断给定序列能否由双端队列得到，画状态图",
+              "note": "区分输入受限与输出受限；合法输出序列判定是选择题常客"
+            },
+            {
+              "id": "C-DS-03-10",
+              "name": "数组的存储：一维/二维数组，行优先与列优先的地址映射公式",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "推导 Loc(a[i][j]) 行优先=Loc(a[0][0])+(i*n+j)*L，列优先对照",
+              "note": "行列下标从 0 还是 1 开始直接影响公式；L 为元素字节数"
+            },
+            {
+              "id": "C-DS-03-11",
+              "name": "特殊矩阵压缩存储：对称矩阵、三角矩阵、三对角矩阵的下标映射",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "推导对称矩阵 k=i(i-1)/2+j-1（i≥j）、三对角 k=2i+j-1 等",
+              "note": "对称矩阵只存下三角，注意 i、j 大小关系；三对角带状矩阵边界行元素数不等"
+            },
+            {
+              "id": "C-DS-03-12",
+              "name": "稀疏矩阵存储：三元组表、十字链表，及其转置与乘法",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现三元组顺序表存储与快速转置",
+              "note": "三元组需记录行、列、值；十字链表适合非零元动态变化"
+            },
+            {
+              "id": "C-DS-03-13",
+              "name": "栈与队列的典型应用：BFS 用队列、DFS 用栈、滑动窗口/单调队列",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "算法设计",
+              "practice": "LeetCode 239 滑动窗口最大值、200 岛屿数量（BFS）",
+              "note": "单调队列维护递减序列；BFS 入队即标记访问避免重复入队"
+            }
+          ]
+        },
+        {
+          "chapterNo": 4,
+          "title": "串",
+          "topics": [
+            {
+              "id": "C-DS-04-01",
+              "name": "串的定义与基本操作：长度、子串、主串、串比较、串连接、求子串",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现 StrAssign/StrCompare/SubString/Concat 等基本操作",
+              "note": "空串长度为 0，空格串长度不为 0；子串必须连续"
+            },
+            {
+              "id": "C-DS-04-02",
+              "name": "串的存储结构：定长顺序存储、堆分配存储、块链存储",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "分别用定长数组和 malloc 堆实现串，比较优缺点",
+              "note": "定长存储可能截断；堆存储需手动管理内存；块链存储密度低"
+            },
+            {
+              "id": "C-DS-04-03",
+              "name": "朴素模式匹配（BF 算法）：逐个比对、失配回退主串指针",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "实现 BF，LeetCode 28 暴力解法，分析最坏 O(n*m)",
+              "note": "失配后主串指针 i 回退到 i-j+1，易写错；最好 O(n)"
+            },
+            {
+              "id": "C-DS-04-04",
+              "name": "KMP 算法基本思想：利用已匹配信息，主串指针不回退",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手推模式串匹配过程，标注 j 的跳转",
+              "note": "主串指针 i 不回溯是 KMP 精髓；失配时 j=next[j]"
+            },
+            {
+              "id": "C-DS-04-05",
+              "name": "next 数组的求法：next[j] 为 j 前最长相等前后缀长度 +1（严蔚敏从 1 编号）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算多个模式串的 next 数组，写代码生成 next",
+              "note": "next[1]=0；前缀不含末字符、后缀不含首字符；编号起点不同结果不同"
+            },
+            {
+              "id": "C-DS-04-06",
+              "name": "nextval 数组（优化 next）：消除相同字符的无效回退",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "由 next 推导 nextval，手算并与 KMP 匹配过程对照",
+              "note": "当 p[j]==p[next[j]] 时 nextval[j]=nextval[next[j]]，否则等于 next[j]"
+            },
+            {
+              "id": "C-DS-04-07",
+              "name": "KMP 时间复杂度 O(n+m) 与空间复杂度 O(m)，及其实践应用",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 28 用 KMP 实现 strStr，LeetCode 459 重复子串",
+              "note": "求 next 本身 O(m)；KMP 适合无回溯流式匹配；勿与 BF 复杂度混淆"
+            }
+          ]
+        },
+        {
+          "chapterNo": 5,
+          "title": "树与二叉树",
+          "topics": [
+            {
+              "id": "C-DS-05-01",
+              "name": "树的基本概念与术语：根、叶子、度、层次、深度、高度、兄弟、祖先",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "画一棵树并标注各术语，统计度与层次",
+              "note": "结点的度是孩子数，树的度是最大结点度；深度自上而下、高度自下而上"
+            },
+            {
+              "id": "C-DS-05-02",
+              "name": "树的性质：结点数=所有结点度数之和+1；度为 m 的树第 i 层最多 m^(i-1) 个结点",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用结点数与度数关系列方程求解叶子数",
+              "note": "树中结点总数 n = Σ(度数)+1 是核心恒等式；注意与二叉树性质区分"
+            },
+            {
+              "id": "C-DS-05-03",
+              "name": "二叉树的定义与五种基本形态：空、仅根、只有左、只有右、左右俱全",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "枚举 n=0/1/2/3 的所有二叉树形态（卡特兰数）",
+              "note": "二叉树可为空；左右子树严格有序，不能颠倒"
+            },
+            {
+              "id": "C-DS-05-04",
+              "name": "二叉树性质：n0=n2+1；第 i 层最多 2^(i-1)；高度 h 最多 2^h-1 个结点",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 n0=n2+1 解叶子结点计数题，验证完全二叉树",
+              "note": "n0=n2+1 对任意非空二叉树成立；注意「最多」与「恰好」的区别"
+            },
+            {
+              "id": "C-DS-05-05",
+              "name": "完全二叉树性质：高度 ⌊log2 n⌋+1，结点编号与数组下标对应关系",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "给定 n 求高度与叶子数；用编号推父子关系",
+              "note": "完全二叉树只有最下层可能不满且靠左；n 为偶数时度为 1 的结点有 1 个"
+            },
+            {
+              "id": "C-DS-05-06",
+              "name": "二叉树的顺序存储：数组下标 i 的左孩子 2i、右孩子 2i+1、父 ⌊i/2⌋",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用数组存储完全二叉树并实现遍历；对比非完全树的空间浪费",
+              "note": "下标通常从 1 开始；非完全二叉树用顺序存储会浪费大量空间"
+            },
+            {
+              "id": "C-DS-05-07",
+              "name": "二叉树的链式存储：二叉链表（lchild/data/rchild）与三叉链表（加 parent）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "定义 BiTNode 结构体，统计空指针个数（n+1）",
+              "note": "二叉链表 n 个结点有 n+1 个空指针域；三叉链表便于找父结点"
+            },
+            {
+              "id": "C-DS-05-08",
+              "name": "二叉树先序遍历（根-左-右）：递归与非递归（栈）实现",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 144 递归/迭代；手写非递归先序",
+              "note": "非递归先序入栈顺序为先右后左；勿漏空树判定"
+            },
+            {
+              "id": "C-DS-05-09",
+              "name": "二叉树中序遍历（左-根-右）：递归与非递归实现，BST 中序有序",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 94 递归/迭代；验证 BST 中序递增",
+              "note": "中序非递归沿左链入栈；BST 中序遍历得到升序序列是关键性质"
+            },
+            {
+              "id": "C-DS-05-10",
+              "name": "二叉树后序遍历（左-右-根）：递归与非递归实现",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 145；用双栈或 last 指针实现非递归后序",
+              "note": "后序非递归需记录上次访问结点；后序适合释放/求表达式值"
+            },
+            {
+              "id": "C-DS-05-11",
+              "name": "二叉树层次遍历：借助队列逐层访问，可求宽度/层数",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 102 层序遍历、199 右视图、662 最大宽度",
+              "note": "入队前判空、出队时子结点入队；按层处理需记录当前层结点数"
+            },
+            {
+              "id": "C-DS-05-12",
+              "name": "由遍历序列构造二叉树：前序+中序、后序+中序可唯一确定；前序+后序不唯一",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 105/106 构造二叉树，递归划分左右子树",
+              "note": "必须含中序才能唯一确定；前序+后序无法确定单孩子方向"
+            },
+            {
+              "id": "C-DS-05-13",
+              "name": "线索二叉树：ltag/rtag 标志，前序/中序/后序线索化及线索遍历",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "手画中序线索链表；实现中序线索化与前驱后继查找",
+              "note": "ltag=1 表示左指针为前驱线索；中序线索最常用；线索化需全局 pre 指针"
+            },
+            {
+              "id": "C-DS-05-14",
+              "name": "树与森林转换为二叉树：左孩子右兄弟表示法",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "把多叉树/森林转为二叉树并画图；反向还原",
+              "note": "树的根无右孩子；森林转换后根结点沿右链连接各树根；转换不唯一性需注意"
+            },
+            {
+              "id": "C-DS-05-15",
+              "name": "树的遍历与森林遍历：先根/后根对应二叉树先序/中序，层次遍历",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "分别写出树先根、后根、层次遍历序列并与二叉树遍历对应",
+              "note": "树先根=二叉树先序，树后根=二叉树中序；森林遍历规则对应清晰"
+            },
+            {
+              "id": "C-DS-05-16",
+              "name": "哈夫曼树：带权路径长度 WPL 最小，构造过程与性质（无度为 1 结点）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算给定权值构造哈夫曼树并求 WPL；验证 n0=n2+1",
+              "note": "每次取最小两个权值合并；WPL=Σ(权值×路径长度)；哈夫曼树不唯一但 WPL 唯一"
+            },
+            {
+              "id": "C-DS-05-17",
+              "name": "哈夫曼编码：前缀编码、平均码长计算、压缩率分析",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "为字符集设计哈夫曼编码，计算平均码长并与定长编码比较",
+              "note": "前缀编码保证无二义；频率高的字符码短；左右分支 0/1 约定可不同"
+            },
+            {
+              "id": "C-DS-05-18",
+              "name": "并查集：双亲表示法、Find/Union、路径压缩与按秩合并",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 547 省份数量、684 冗余连接；实现路径压缩",
+              "note": "路径压缩后树高接近常数；按秩合并避免退化成链；Find 需处理根判定"
+            },
+            {
+              "id": "C-DS-05-19",
+              "name": "树的应用：表达式树、二叉排序树判定、平衡性判定、树形 DP 入门",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "算法设计",
+              "practice": "LeetCode 98 验证 BST、110 平衡二叉树、124 最大路径和",
+              "note": "验证 BST 需传上下界而非仅比较父子；后序自底向上求高度更高效"
+            }
+          ]
+        },
+        {
+          "chapterNo": 6,
+          "title": "图",
+          "topics": [
+            {
+              "id": "C-DS-06-01",
+              "name": "图的基本概念：有向/无向、完全图、稠密/稀疏、度、入度/出度、路径、连通、强连通",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "统计各类图的边数上界：无向 n(n-1)/2、有向 n(n-1)",
+              "note": "无向图度之和=2e；有向图入度之和=出度之和=e；连通与强连通区分"
+            },
+            {
+              "id": "C-DS-06-02",
+              "name": "邻接矩阵存储：矩阵元素含义、空间 O(n²)、适合稠密图、度与边判定",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "实现邻接矩阵建图与遍历；由矩阵求度/入度/出度",
+              "note": "无向图矩阵对称；有向图行出列入；空间 O(n²) 对稀疏图浪费"
+            },
+            {
+              "id": "C-DS-06-03",
+              "name": "邻接表存储：顶点表+边表、空间 O(n+e)、适合稀疏图、出度易求入度难求",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "实现邻接表建图；对比求入度需逆邻接表",
+              "note": "邻接表不唯一（边结点顺序）；无向图每条边存两次；求有向图入度需遍历全表"
+            },
+            {
+              "id": "C-DS-06-04",
+              "name": "十字链表：有向图的链式存储，同时保留出边与入边",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画有向图十字链表结构，标注 tail/head 链",
+              "note": "十字链表专用于有向图；适合求入度与出度；结构较复杂易画错"
+            },
+            {
+              "id": "C-DS-06-05",
+              "name": "邻接多重表：无向图的链式存储，每条边只存一个结点",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画无向图邻接多重表，标注 ivex/jvex/ilink/jlink",
+              "note": "邻接多重表专用于无向图；相比邻接表节省一条边的重复存储"
+            },
+            {
+              "id": "C-DS-06-06",
+              "name": "广度优先遍历（BFS）：队列实现、层次扩展、复杂度与生成树",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 200 岛屿数量、994 腐烂的橘子；实现 BFS",
+              "note": "邻接表 O(n+e)、邻接矩阵 O(n²)；需 visited 数组防重复；BFS 生成树高度最小"
+            },
+            {
+              "id": "C-DS-06-07",
+              "name": "深度优先遍历（DFS）：递归/栈实现、复杂度与生成森林",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 200、695 岛屿最大面积；实现递归与迭代 DFS",
+              "note": "邻接表 O(n+e)、邻接矩阵 O(n²)；非连通图产生生成森林；递归深度可能溢出"
+            },
+            {
+              "id": "C-DS-06-08",
+              "name": "最小生成树（MST）概念：连通网、权值和最小、边数 n-1、可能不唯一",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算给定无向网的最小生成树，比较 Prim/Kruskal 结果",
+              "note": "MST 权值唯一但树可能不唯一；MST 不一定是最短路径树"
+            },
+            {
+              "id": "C-DS-06-09",
+              "name": "Prim 算法：从顶点出发贪心扩展，O(n²)，适合稠密图",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算 Prim 逐步加入过程；LeetCode 1584 用 Prim 实现",
+              "note": "每次选连接已选集合的最小边；与起点有关但结果权值相同；适合稠密图"
+            },
+            {
+              "id": "C-DS-06-10",
+              "name": "Kruskal 算法：按权值排序选边+并查集判环，O(e log e)，适合稀疏图",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "LeetCode 1584 用 Kruskal+并查集实现；手算选边顺序",
+              "note": "选边需判是否成环；边数到 n-1 停止；适合稀疏图，常与并查集联合命题"
+            },
+            {
+              "id": "C-DS-06-11",
+              "name": "单源最短路径 Dijkstra：贪心+松弛，O(n²)，不适用于负权边",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "LeetCode 743 网络延迟；手算 Dijkstra 距离表更新过程",
+              "note": "不能处理负权边；每轮选未确定的最小 dist 顶点；dist 更新需取 min"
+            },
+            {
+              "id": "C-DS-06-12",
+              "name": "多源最短路径 Floyd：动态规划三重循环，O(n³)，可处理负权（无负环）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算 Floyd 矩阵迭代；实现三重循环 k-i-j 顺序",
+              "note": "最外层必须是中间点 k；负环会导致结果无意义；适合小规模全源最短路"
+            },
+            {
+              "id": "C-DS-06-13",
+              "name": "拓扑排序：AOV 网、入度为 0 入队、判环、序列不唯一",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "LeetCode 207/210 课程表；实现 Kahn 算法并判环",
+              "note": "有环则无法完成拓扑排序；序列不唯一；入度更新需及时入队"
+            },
+            {
+              "id": "C-DS-06-14",
+              "name": "关键路径：AOE 网、事件最早/最迟时间、活动时间余量、关键活动",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算 AOE 网 ve/vl/e/l，找出关键路径与工期",
+              "note": "关键路径可能不唯一；ve 取最大、vl 取最小；关键活动延误影响总工期"
+            },
+            {
+              "id": "C-DS-06-15",
+              "name": "图的应用综合：连通分量、二分图判定、欧拉/哈密顿路径概念",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 785 二分图判定、547 连通分量",
+              "note": "二分图可用 BFS 染色；欧拉回路条件（度）与哈密顿是 NP 问题需区分"
+            }
+          ]
+        },
+        {
+          "chapterNo": 7,
+          "title": "查找",
+          "topics": [
+            {
+              "id": "C-DS-07-01",
+              "name": "查找基本概念：关键字、查找表、静态/动态查找表、平均查找长度 ASL",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "推导 ASL 成功/失败公式并手算小规模例子",
+              "note": "ASL 分成功与失败；概率相等时 ASL=Σ(比较次数)/n；注意分母不同"
+            },
+            {
+              "id": "C-DS-07-02",
+              "name": "顺序查找：无序/有序表均可，ASL 成功 (n+1)/2，失败 n+1",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "实现带哨兵的顺序查找，统计比较次数",
+              "note": "哨兵可省去越界判断；有序表失败可提前终止降低 ASL"
+            },
+            {
+              "id": "C-DS-07-03",
+              "name": "折半查找（二分）：有序顺序存储、判定树、ASL≈log2(n+1)-1、O(log n)",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 704/35/34；画判定树求 ASL",
+              "note": "仅适用于有序顺序表（链表不行）；mid 取整方式影响判定树；边界 left<=right"
+            },
+            {
+              "id": "C-DS-07-04",
+              "name": "分块查找（索引顺序查找）：块间有序块内无序、索引表、ASL 分析",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "设计索引表并实现分块查找，比较与折半的优劣",
+              "note": "块间有序是前提；最佳块长 √n；ASL=索引查找+块内查找"
+            },
+            {
+              "id": "C-DS-07-05",
+              "name": "二叉排序树（BST）：定义、查找/插入/删除、中序有序",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "LeetCode 700/701/450；实现插入与删除（三种情况）",
+              "note": "删除双孩子结点用中序前驱/后继替换；BST 形态影响 ASL，可能退化为链"
+            },
+            {
+              "id": "C-DS-07-06",
+              "name": "平衡二叉树（AVL）：平衡因子、LL/RR/LR/RL 四种旋转、高度 O(log n)",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手画插入后失衡的旋转调整；实现四种旋转",
+              "note": "平衡因子="
+            },
+            {
+              "id": "C-DS-07-07",
+              "name": "B 树：m 阶定义、结点关键字数范围、查找/插入/删除与分裂合并",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算 m 阶 B 树插入分裂过程；验证结点关键字数范围",
+              "note": "m 阶最多 m 棵子树、m-1 个关键字；除根外至少 ⌈m/2⌉ 棵子树；根至少 1 个关键字"
+            },
+            {
+              "id": "C-DS-07-08",
+              "name": "B+ 树：与 B 树的区别、所有关键字在叶子、叶子链表、数据库索引应用",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比 B/B+ 树结构差异，画出叶子链表",
+              "note": "B+ 树非叶结点仅作索引；支持范围查询与顺序遍历；与 B 树关键字分布不同"
+            },
+            {
+              "id": "C-DS-07-09",
+              "name": "散列表基本概念：散列函数、散列地址、冲突、装填因子 α",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用简单散列函数建表并统计冲突次数",
+              "note": "冲突不可避免；α=n/m 影响平均查找长度；α 越大冲突概率越高"
+            },
+            {
+              "id": "C-DS-07-10",
+              "name": "散列函数构造：除留余数法、直接定址法、数字分析法、平方取中法、折叠法",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "分别用除留余数/平方取中构造散列函数并比较分布",
+              "note": "除留余数法模数常取质数；直接定址无冲突但空间大；函数应均匀"
+            },
+            {
+              "id": "C-DS-07-11",
+              "name": "冲突处理：开放定址法（线性探测、平方探测、双散列、伪随机）与链地址法",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算线性探测/平方探测的探测序列；实现拉链法",
+              "note": "线性探测易产生堆积；平方探测可能探测不全；链地址法适合冲突多"
+            },
+            {
+              "id": "C-DS-07-12",
+              "name": "散列表查找效率分析：ASL 与装填因子关系、成功/失败 ASL 计算",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "给定散列表手算成功与失败 ASL，对比不同冲突处理方法",
+              "note": "失败 ASL 分母为散列函数值域大小；链地址法与开放定址法公式不同"
+            }
+          ]
+        },
+        {
+          "chapterNo": 8,
+          "title": "排序",
+          "topics": [
+            {
+              "id": "C-DS-08-01",
+              "name": "排序基本概念：内部/外部排序、稳定性定义、排序趟数与比较/移动次数",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用含相等关键字的序列验证各算法稳定性",
+              "note": "稳定性指相等元素相对次序不变；不稳定算法：快排、希尔、简单选择、堆排"
+            },
+            {
+              "id": "C-DS-08-02",
+              "name": "直接插入排序：有序区扩展、O(n²)、最好 O(n)、稳定、适合基本有序",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "手写直接插入排序并统计移动次数；LeetCode 912 对比",
+              "note": "最好情况已有序只需 n-1 次比较；哨兵可简化边界；稳定"
+            },
+            {
+              "id": "C-DS-08-03",
+              "name": "折半插入排序：折半找插入位置，比较 O(n log n)、移动 O(n²)、稳定",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现折半插入并比较与直接插入的比较次数",
+              "note": "仅减少比较次数，移动次数不变；时间复杂度仍 O(n²)；稳定"
+            },
+            {
+              "id": "C-DS-08-04",
+              "name": "希尔排序：增量序列分组插入、O(n^1.3) 左右、不稳定、增量最后为 1",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算给定增量序列的每趟结果；实现 Shell 排序",
+              "note": "不稳定；时间复杂度依赖增量序列；增量必须最终为 1 才能保证有序"
+            },
+            {
+              "id": "C-DS-08-05",
+              "name": "冒泡排序：相邻交换、每趟确定最值、最好 O(n)、稳定",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "实现带 flag 的冒泡排序；统计交换次数",
+              "note": "最好已有序 O(n)（加 flag）；稳定；每趟可缩小无序区右边界"
+            },
+            {
+              "id": "C-DS-08-06",
+              "name": "快速排序：分治+枢轴划分、平均 O(n log n)、最坏 O(n²)、不稳定、空间 O(log n)",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计、综合应用",
+              "practice": "手写 partition 与递归快排；LeetCode 215 用快排思想求第 k 大",
+              "note": "最坏出现在基本有序且取端点为枢轴；不稳定；递归栈空间 O(log n)~O(n)"
+            },
+            {
+              "id": "C-DS-08-07",
+              "name": "简单选择排序：每趟选最小、O(n²)、不稳定、移动次数少",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "实现简单选择排序并统计交换次数",
+              "note": "不稳定（交换可能跨越相等元素）；比较次数固定 n(n-1)/2；移动次数最少"
+            },
+            {
+              "id": "C-DS-08-08",
+              "name": "堆排序：大根堆/小根堆、建堆 O(n)、调整 O(log n)、O(n log n)、不稳定",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计、综合应用",
+              "practice": "手写向下调整建堆与堆排序；LeetCode 215 用堆求 TopK",
+              "note": "建堆自底向上从 ⌊n/2⌋ 开始；不稳定；升序用大根堆；插入/删除调整方向勿反"
+            },
+            {
+              "id": "C-DS-08-09",
+              "name": "归并排序：二路归并分治、O(n log n)、空间 O(n)、稳定",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、算法设计",
+              "practice": "实现二路归并排序；LeetCode 148 排序链表、剑指 51 逆序对",
+              "note": "稳定；需 O(n) 辅助数组；归并趟数 ⌈log2 n⌉；适合链表与外部排序"
+            },
+            {
+              "id": "C-DS-08-10",
+              "name": "基数排序：最低位优先（LSD）分配-收集、O(d(n+r))、空间 O(r)、稳定",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "手算多关键字基数排序每趟分配收集过程",
+              "note": "稳定；适合整数/定长字符串；d 为位数、r 为基数；与比较排序本质不同"
+            },
+            {
+              "id": "C-DS-08-11",
+              "name": "外部排序：多路归并、败者树、置换-选择排序、最佳归并树",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "手算多路归并的归并趟数与 I/O 次数；画败者树",
+              "note": "增大归并路数可减少 I/O；败者树降低比较次数；置换-选择生成初始归并段"
+            },
+            {
+              "id": "C-DS-08-12",
+              "name": "排序算法综合比较：时间复杂度、空间复杂度、稳定性、适用场景",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "整理各算法对比表；根据数据特征（规模、有序度、稳定性要求）选型",
+              "note": "快排平均最快但不稳定；要求稳定选归并/插入/冒泡；基本有序选插入/冒泡"
+            },
+            {
+              "id": "C-DS-08-13",
+              "name": "各趟排序结果判定：根据中间状态反推算法与趟数",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "给出一趟/两趟后的序列，判断属于哪种排序及下一趟结果",
+              "note": "快排每趟确定枢轴最终位置；堆排每趟确定一个最值到末尾；冒泡每趟确定一个最值"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "computer-organization",
+      "name": "计算机组成原理",
+      "abbr": "CO",
+      "totalTopics": 93,
+      "chapters": [
+        {
+          "chapterNo": 1,
+          "title": "计算机系统概述",
+          "topics": [
+            {
+              "id": "C-CO-01-01",
+              "name": "计算机发展历程",
+              "mastery": "了解",
+              "difficulty": "★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "整理「电子管→晶体管→中小规模集成电路→大规模/超大规模集成电路」四代特征对照表并绘制时间轴",
+              "note": "第四代以微处理器为标志；勿与摩尔定律混淆"
+            },
+            {
+              "id": "C-CO-01-02",
+              "name": "计算机系统层次结构",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画出「硬件→微程序→机器语言→操作系统→汇编语言→高级语言→应用」多层虚拟机器层次图",
+              "note": "虚拟机器逐级向上屏蔽底层细节；上下层调用关系"
+            },
+            {
+              "id": "C-CO-01-03",
+              "name": "冯·诺依曼结构",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用伪代码模拟「存储程序」的取指—译码—执行流程，体会指令与数据同存一存储器",
+              "note": "五大部件+存储程序+二进制；冯·诺依曼瓶颈指 CPU 与存储器速度不匹配"
+            },
+            {
+              "id": "C-CO-01-04",
+              "name": "计算机硬件组成",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "绘制运算器、控制器、存储器、输入设备、输出设备五大部件数据流图，标注总线与寄存器",
+              "note": "运算器+控制器=CPU；五大部件之间通过总线/数据通路交换信息"
+            },
+            {
+              "id": "C-CO-01-05",
+              "name": "软件分类",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "列出系统软件（OS、编译/解释程序、汇编程序、数据库管理系统）与应用软件类别并对比",
+              "note": "编译程序与解释程序执行方式不同；系统软件不等于操作系统"
+            },
+            {
+              "id": "C-CO-01-06",
+              "name": "计算机工作过程",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "手写一条指令在各机器周期内的微操作序列表（取指、译码、取数、运算、写回）",
+              "note": "取指阶段与执行阶段划分；间址周期何时插入"
+            },
+            {
+              "id": "C-CO-01-07",
+              "name": "主频、时钟周期、CPI",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "给定指令序列与各类指令 CPI，编程计算程序执行时间 T=指令条数×CPI×时钟周期",
+              "note": "CPI 是平均每条指令所需时钟周期数；T=1/f，勿把主频当执行时间"
+            },
+            {
+              "id": "C-CO-01-08",
+              "name": "MIPS、MFLOPS、FLOPS",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "写脚本由主频 f 与 CPI 计算 MIPS=f/(CPI×10^6)，再由指令数估算执行时间",
+              "note": "MIPS 与 MFLOPS 不能混用；MIPS 只反映整数指令吞吐"
+            },
+            {
+              "id": "C-CO-01-09",
+              "name": "字长、存储容量、带宽、响应时间、吞吐量",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "换算 KB/MB/GB 与 2 的幂，计算存储器带宽=数据宽度×传输频率",
+              "note": "机器字长、存储字长、指令字长、数据字长四者区分"
+            },
+            {
+              "id": "C-CO-01-10",
+              "name": "性能综合：加速比与 Amdahl 定律",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "编程计算并行/优化后加速比，绘出 Amdahl 极限曲线",
+              "note": "加速比=改进前时间/改进后时间；受可改进比例限制"
+            }
+          ]
+        },
+        {
+          "chapterNo": 2,
+          "title": "数据的表示和运算",
+          "topics": [
+            {
+              "id": "C-CO-02-01",
+              "name": "进位计数制及相互转换",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "编程实现任意进制互转；小数部分用「乘 2 取整、乘 8/16 取整」并处理循环精度",
+              "note": "整数除基取余逆序；小数转换可能无限循环需设精度"
+            },
+            {
+              "id": "C-CO-02-02",
+              "name": "无符号数与有符号数、真值与机器数",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "给定字长 n 计算范围：无符号 0~2ⁿ−1，补码 −2ⁿ⁻¹~2ⁿ⁻¹−1",
+              "note": "真值带符号，机器数含符号位；n 位补码负数比正数多一个"
+            },
+            {
+              "id": "C-CO-02-03",
+              "name": "原码表示",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "编写原码编码/解码函数，观察 +0 与 −0 两种零",
+              "note": "原码表示范围 −(2ⁿ⁻¹−1)~+(2ⁿ⁻¹−1)；零有两种形式"
+            },
+            {
+              "id": "C-CO-02-04",
+              "name": "反码表示",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现原码↔反码转换（负数按位取反）",
+              "note": "反码零也有 +0/−0；仅作求补码中间步骤"
+            },
+            {
+              "id": "C-CO-02-05",
+              "name": "补码表示",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "实现补码加减与补码求真值（符号位权重为负）",
+              "note": "补码零唯一；最小负数 −2ⁿ⁻¹ 无对应正数；模运算思想"
+            },
+            {
+              "id": "C-CO-02-06",
+              "name": "移码表示",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "编程比较移码与补码数值顺序，验证移码保持真值单调",
+              "note": "移码=补码符号位取反；全 0 表示最小，常用于浮点阶码"
+            },
+            {
+              "id": "C-CO-02-07",
+              "name": "定点数加减运算与溢出判断",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "用位运算模拟补码加法，以符号位进位与最高数值位进位异或判溢出；再用双符号位法校验",
+              "note": "溢出≠进位；双符号位 01 正溢、10 负溢；减法化为加补码"
+            },
+            {
+              "id": "C-CO-02-08",
+              "name": "定点数乘法（原码一位乘、补码 Booth）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "手写 Booth 乘法逐位迭代表格，再用程序模拟部分积右移",
+              "note": "原码乘符号单独处理；Booth 按 y_{i+1}−y_i 决定加/减被乘数"
+            },
+            {
+              "id": "C-CO-02-09",
+              "name": "定点数除法（恢复余数法、加减交替法）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "模拟恢复余数除法过程并对比加减交替法步数",
+              "note": "商的符号单独定；余数符号与被除数一致"
+            },
+            {
+              "id": "C-CO-02-10",
+              "name": "浮点数表示（阶码、尾数、规格化、隐藏位）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "将十进制小数转为二进制规格化浮点，写出阶码与尾数",
+              "note": "规格化尾数绝对值∈[1/2,1)；阶码用移码/偏置，尾数用原码或补码"
+            },
+            {
+              "id": "C-CO-02-11",
+              "name": "IEEE 754 单/双精度",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "手写 IEEE754 单精度编码/解码程序：符号 1 位、阶码 8/11 位（偏置 127/1023）、尾数 23/52 位",
+              "note": "隐藏位 1；阶码全 0=0/非规格化，全 1=无穷/NaN；偏置不是 128"
+            },
+            {
+              "id": "C-CO-02-12",
+              "name": "浮点数运算（对阶、尾数运算、规格化、舍入、溢出）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "分步模拟浮点加法：对阶→尾数相加→规格化→舍入→判溢出",
+              "note": "小阶向大阶对齐；舍入用「0 舍 1 入」；阶码溢出才是真溢出"
+            },
+            {
+              "id": "C-CO-02-13",
+              "name": "C 语言类型转换与内存表示",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "用 C/Python 打印 int/float 的字节序列验证大小端、截断与整型提升",
+              "note": "有符号与无符号混合运算会转无符号；窄化截断取低位；大小端影响字节序"
+            },
+            {
+              "id": "C-CO-02-14",
+              "name": "奇偶校验",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "实现奇/偶校验位生成与校验函数",
+              "note": "只能检奇数位错、不能纠错、不能检偶数位错"
+            },
+            {
+              "id": "C-CO-02-15",
+              "name": "海明码",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "编程生成海明码并按校验组定位纠正一位错",
+              "note": "校验位在 2ⁱ 位置；总校验位满足 2ᵏ≥n+k+1；可纠一位检两位"
+            },
+            {
+              "id": "C-CO-02-16",
+              "name": "CRC 循环冗余校验",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "实现模 2 除法生成 CRC 码并验证余数为 0",
+              "note": "附加 0 的个数=生成多项式最高次；模 2 运算无借位"
+            },
+            {
+              "id": "C-CO-02-17",
+              "name": "算术逻辑单元 ALU 与加法器",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "用门级逻辑或位运算设计 8 位 ALU，支持加减、与/或/异或、比较；对比串行与超前进位",
+              "note": "全加器进位表达式；串行进位延迟大，超前进位降低延迟；溢出判定位"
+            },
+            {
+              "id": "C-CO-02-18",
+              "name": "各码制表示范围与数据溢出综合",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "编制原码/反码/补码/移码范围对照表并写溢出判定程序",
+              "note": "移码与补码范围不同；补码最小负数取负仍为自身"
+            }
+          ]
+        },
+        {
+          "chapterNo": 3,
+          "title": "存储系统",
+          "topics": [
+            {
+              "id": "C-CO-03-01",
+              "name": "存储层次结构",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "绘制寄存器—Cache—主存—辅存金字塔，标注典型容量、速度、成本/位",
+              "note": "Cache-主存层对程序员透明由硬件实现；主存-辅存层由 OS+硬件实现"
+            },
+            {
+              "id": "C-CO-03-02",
+              "name": "存储器分类与性能指标",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "列出按介质/存取方式分类表，区分存取时间与存取周期",
+              "note": "存取周期=存取时间+恢复时间，通常大于存取时间"
+            },
+            {
+              "id": "C-CO-03-03",
+              "name": "SRAM",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "编制 SRAM/DRAM 特性对比表（速度、集成度、功耗、刷新、用途）",
+              "note": "SRAM 用触发器、不需刷新、速度快、成本高，用作 Cache"
+            },
+            {
+              "id": "C-CO-03-04",
+              "name": "DRAM 与刷新",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "计算集中/分散/异步刷新方式下的刷新开销与刷新周期",
+              "note": "刷新按行进行、不选片、占用存取周期；刷新周期通常 2ms"
+            },
+            {
+              "id": "C-CO-03-05",
+              "name": "ROM（掩膜/PROM/EPROM/EEPROM/Flash）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "整理各类 ROM 可编程性与擦除方式对照表",
+              "note": "Flash 兼具非易失与可擦写；EEPROM 可电擦除按字节"
+            },
+            {
+              "id": "C-CO-03-06",
+              "name": "主存容量扩展（位扩展、字扩展、字位同时扩展）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "给定芯片规格与目标容量，编程计算所需芯片数并设计地址译码",
+              "note": "位扩展扩数据线、字扩展扩地址线；片选信号来源与译码"
+            },
+            {
+              "id": "C-CO-03-07",
+              "name": "主存与 CPU 连接",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "画出 CPU（地址线/数据线/读写控制）与存储芯片连接图，标注片内/片选地址分配",
+              "note": "低位地址接片内、高位接译码器；MDR/MAR 位宽与线数对应"
+            },
+            {
+              "id": "C-CO-03-08",
+              "name": "双端口 RAM",
+              "mastery": "了解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "描述双端口同时访问同一单元的冲突与仲裁解决",
+              "note": "两端同时写同一单元才冲突；同时读不冲突"
+            },
+            {
+              "id": "C-CO-03-09",
+              "name": "多模块存储器（单体多字、多体交叉）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "计算低位交叉存储连续读 m 个字的时间与带宽提升",
+              "note": "低位交叉编址、模块数 m，连续访问时间≈T+(m−1)τ；高位交叉不提速"
+            },
+            {
+              "id": "C-CO-03-10",
+              "name": "Cache 基本原理与局部性",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用一段访问序列统计时间/空间局部性，模拟有 Cache 与无 Cache 的命中差异",
+              "note": "时间局部性（刚访问的还会访问）、空间局部性（邻近会被访问）"
+            },
+            {
+              "id": "C-CO-03-11",
+              "name": "Cache 直接映射",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "实现直接映射：地址划分标记/行号/块内地址并查表命中",
+              "note": "块大小定块内地址位，行数定行号位，其余为标记；冲突率高"
+            },
+            {
+              "id": "C-CO-03-12",
+              "name": "Cache 全相联映射",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "模拟全相联任意块装入任意行，比较标记全地址",
+              "note": "标记位=主存块地址全部位；比较器多、成本高、命中率高"
+            },
+            {
+              "id": "C-CO-03-13",
+              "name": "Cache 组相联映射",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "实现 n 路组相联：组号索引、组内 n 路比较、标记匹配",
+              "note": "组内相联度 n 决定比较器数；标记位在行号与块内地址之间"
+            },
+            {
+              "id": "C-CO-03-14",
+              "name": "Cache 替换算法（FIFO/LRU/LFU/随机）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "模拟 LRU（栈或计数器实现）替换过程并统计命中率",
+              "note": "LRU 近似最优；FIFO 可能出现 Belady 异常"
+            },
+            {
+              "id": "C-CO-03-15",
+              "name": "Cache 写策略（写直达/写回、写分配/非写分配）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "对比四种写策略组合，说明脏位作用与一致性维护",
+              "note": "写回需脏位、减少写主存；写直达简单但写带宽大；读缺失常用写分配"
+            },
+            {
+              "id": "C-CO-03-16",
+              "name": "Cache 命中率与平均访问时间 AMAT",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "编程计算 AMAT=命中时间+缺失率×(缺失代价)，并算相对加速比",
+              "note": "缺失率=1−命中率；多级 Cache 逐级累加缺失代价"
+            },
+            {
+              "id": "C-CO-03-17",
+              "name": "虚拟存储器概念（页式/段式/段页式）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "比较页式、段式、段页式的划分依据、碎片与地址转换",
+              "note": "虚拟地址空间可大于物理空间；页式按固定大小、段式按逻辑意义"
+            },
+            {
+              "id": "C-CO-03-18",
+              "name": "页式虚拟存储与地址转换（页表、多级页表、缺页）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "模拟虚拟地址→物理地址转换，含多级页表逐级查表与缺页处理",
+              "note": "虚拟地址=虚页号+页内偏移；页表项含有效位/脏位/物理页号；缺页由 OS 处理"
+            },
+            {
+              "id": "C-CO-03-19",
+              "name": "TLB 快表",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "绘制 TLB 命中→直接得物理页号、未命中→查页表→填 TLB 的完整流程图",
+              "note": "TLB 缓存页表项，Cache 缓存数据；TLB 与 Cache 相互独立"
+            },
+            {
+              "id": "C-CO-03-20",
+              "name": "外存储器：磁盘结构与访问时间",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "编程计算磁盘访问时间=平均寻道时间+平均旋转延迟(1/2 旋转周期)+传输时间",
+              "note": "平均旋转延迟为半圈时间；传输率与扇区/转速相关；容量=柱面×磁头×扇区×扇区大小"
+            },
+            {
+              "id": "C-CO-03-21",
+              "name": "磁盘阵列 RAID（0/1/3/5/10）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "整理各级 RAID 的冗余方式、可用容量与读写性能对照",
+              "note": "RAID0 无冗余；RAID5 分布式奇偶校验、可容一块盘故障"
+            },
+            {
+              "id": "C-CO-03-22",
+              "name": "固态硬盘 SSD",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "对比 SSD 与 HDD 的随机/顺序读写、寿命与写放大",
+              "note": "SSD 无机械寻道、随机读快；存在写放大与磨损均衡、擦写次数限制"
+            }
+          ]
+        },
+        {
+          "chapterNo": 4,
+          "title": "指令系统",
+          "topics": [
+            {
+              "id": "C-CO-04-01",
+              "name": "指令格式（操作码+地址码，零/一/二/三地址）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "设计一个含操作码与地址码的指令格式，计算可表示指令数与寻址范围",
+              "note": "操作码位数决定最多指令条数；地址码个数与指令功能相关"
+            },
+            {
+              "id": "C-CO-04-02",
+              "name": "定长操作码与扩展操作码",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "设计扩展操作码方案并验证「短码不是长码前缀」无冲突",
+              "note": "扩展时须预留前缀，否则编码冲突；高频综合考点"
+            },
+            {
+              "id": "C-CO-04-03",
+              "name": "指令字长与存储字长、机器字长关系",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "计算按字/按字节编址下指令条数与存储容量",
+              "note": "指令字长可等于或不等于机器字长；按字编址与按字节编址换算易错"
+            },
+            {
+              "id": "C-CO-04-04",
+              "name": "指令寻址与数据寻址方式",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "编程计算立即/直接/间接/寄存器/寄存器间接/变址/基址/相对/堆栈各方式的 EA",
+              "note": "间接寻址多次访存；相对寻址 EA=(PC)+偏移；变址用变址寄存器"
+            },
+            {
+              "id": "C-CO-04-05",
+              "name": "指令类型",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "按数据传送、算术逻辑、移位、转移/控制、I/O、系统分类整理指令清单",
+              "note": "转移与调用区别（是否保存返回地址）；移位分算术/逻辑/循环"
+            },
+            {
+              "id": "C-CO-04-06",
+              "name": "CISC 与 RISC",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "编制 CISC/RISC 在指令数量、长度、寻址方式、流水线适配上的对比表",
+              "note": "RISC 指令定长、寻址简单、寄存器多，更适合流水线"
+            },
+            {
+              "id": "C-CO-04-07",
+              "name": "高级语言与机器级代码对应",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "把简单 C 函数编译/汇编为汇编代码，标注编译—汇编—链接各阶段产物",
+              "note": "编译→汇编→链接顺序；源程序→汇编→目标文件→可执行文件"
+            },
+            {
+              "id": "C-CO-04-08",
+              "name": "指令集体系结构 ISA",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "列出 ISA 包含的寄存器、指令、数据类型、寻址方式与异常类型",
+              "note": "ISA 是软硬件接口，硬件实现可不同而 ISA 一致"
+            },
+            {
+              "id": "C-CO-04-09",
+              "name": "过程调用与栈帧",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "模拟函数调用时栈帧的压栈/出栈、参数传递与返回地址保存",
+              "note": "返回地址压栈；栈增长方向；局部变量与保存寄存器"
+            }
+          ]
+        },
+        {
+          "chapterNo": 5,
+          "title": "中央处理器",
+          "topics": [
+            {
+              "id": "C-CO-05-01",
+              "name": "CPU 功能与基本结构",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "绘制 CPU 内部（运算器、控制器、寄存器组）结构框图并标注数据/控制流",
+              "note": "CPU=运算器+控制器；控制器指挥、运算器执行"
+            },
+            {
+              "id": "C-CO-05-02",
+              "name": "寄存器功能（通用/PC/IR/MAR/MDR/PSW/SP）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "制作各寄存器作用与位宽对照表",
+              "note": "MAR 位宽对应地址线、MDR 对应数据线；PSW 存状态标志"
+            },
+            {
+              "id": "C-CO-05-03",
+              "name": "指令周期（取指/间址/执行/中断周期）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "画出含间址的指令周期流程图，标注各周期访存次数",
+              "note": "间址周期可多次访存；中断周期在指令结束后检测"
+            },
+            {
+              "id": "C-CO-05-04",
+              "name": "机器周期、时钟周期与时序控制",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "计算不同指令所需机器周期与时钟周期数",
+              "note": "一个机器周期含多个时钟周期；不同指令周期长度可变"
+            },
+            {
+              "id": "C-CO-05-05",
+              "name": "数据通路（单总线/多总线/专用通路）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "画出单总线 CPU 数据通路并写出取指阶段微操作序列",
+              "note": "单总线一次只传一个数据，需暂存器；总线冲突避免"
+            },
+            {
+              "id": "C-CO-05-06",
+              "name": "硬布线控制器",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "用组合逻辑设计简单指令的控制信号产生逻辑",
+              "note": "硬布线速度快、修改困难；基于时序与指令译码"
+            },
+            {
+              "id": "C-CO-05-07",
+              "name": "微程序控制器（微指令/微操作/微程序/控制存储器）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "编写取指周期微程序并映射到控制存储器地址",
+              "note": "微指令是机器指令的实现层；控制存储器只读、按微地址访问"
+            },
+            {
+              "id": "C-CO-05-08",
+              "name": "微指令编码方式与下地址形成",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "用字段直接编码设计微指令格式，把互斥微操作放入同一字段",
+              "note": "互斥微操作可同段编码；字段需留空操作码避免歧义"
+            },
+            {
+              "id": "C-CO-05-09",
+              "name": "硬布线与微程序控制比较",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比两种控制器在速度、灵活性、可修改性上的差异",
+              "note": "微程序灵活但速度慢；硬布线快但不易扩展"
+            },
+            {
+              "id": "C-CO-05-10",
+              "name": "异常与中断",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "描述中断响应过程（关中断、保存断点、转中断服务）与中断向量使用",
+              "note": "中断隐指令由硬件完成；内中断（故障/陷阱/终止）与外中断区分"
+            },
+            {
+              "id": "C-CO-05-11",
+              "name": "指令流水线基本概念",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "绘制 k 段流水线时空图，标出填充分量",
+              "note": "流水线提高吞吐率不缩短单条延迟；理想 k 段加速比上限为 k"
+            },
+            {
+              "id": "C-CO-05-12",
+              "name": "流水线冒险（结构/数据/控制相关）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "分析给定指令序列存在哪类冒险并列出冲突指令对",
+              "note": "RAW/WAR/WAW；结构冲突为资源争用，控制冲突为分支"
+            },
+            {
+              "id": "C-CO-05-13",
+              "name": "流水线冒险处理（转发/停顿/分支预测/延迟槽）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "模拟转发（旁路）与停顿的流水线时序，标出插入气泡",
+              "note": "load-use 冒险无法仅靠转发，须停顿一拍；分支预测减少控制冲突"
+            },
+            {
+              "id": "C-CO-05-14",
+              "name": "流水线性能（吞吐率/加速比/效率）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "编程计算 k 段流水线执行 n 条指令时间 T=(k+n−1)×Δt 及加速比",
+              "note": "加速比 S=nk/(k+n−1)；n→∞ 时趋于 k；含冒险时需修正"
+            },
+            {
+              "id": "C-CO-05-15",
+              "name": "超标量、超流水线与动态调度",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "比较超标量（空间并行）、超流水线（时间并行）、动态调度特性",
+              "note": "超标量多条并行、超流水线细分流水段提高频率"
+            },
+            {
+              "id": "C-CO-05-16",
+              "name": "多处理器基本概念（Flynn 分类、多核、共享内存）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用 SISD/SIMD/MISD/MIMD 分类整理并行计算机并举例",
+              "note": "SIMD 单指令多数据；MIMD 含多核与多处理器；共享内存与消息传递"
+            }
+          ]
+        },
+        {
+          "chapterNo": 6,
+          "title": "总线",
+          "topics": [
+            {
+              "id": "C-CO-06-01",
+              "name": "总线概念与特性",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "描述总线共享、分时、一次仅供一个部件使用的特性",
+              "note": "总线是共享介质，需分时使用；总线宽度影响并行传输位数"
+            },
+            {
+              "id": "C-CO-06-02",
+              "name": "总线分类（片内/系统/通信；数据/地址/控制）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "绘制总线分类树并标注系统总线的三组信号线",
+              "note": "系统总线含数据、地址、控制三组；片内总线在芯片内部"
+            },
+            {
+              "id": "C-CO-06-03",
+              "name": "总线性能指标（宽度/频率/带宽）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "编程计算总线带宽=总线宽度×总线频率/每传输字节数",
+              "note": "带宽单位与位/字节换算；宽度指数据线位数"
+            },
+            {
+              "id": "C-CO-06-04",
+              "name": "总线事务与总线周期",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "绘制总线读/写事务时序（请求、仲裁、寻址、传输、释放）",
+              "note": "总线周期含寻址与数据传输阶段；突发传输可减少开销"
+            },
+            {
+              "id": "C-CO-06-05",
+              "name": "总线定时（同步/异步/半同步）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "对比同步（统一时钟）、异步（握手）、半同步的时序与适用场景",
+              "note": "异步用请求/应答握手；同步适合速度相近设备"
+            },
+            {
+              "id": "C-CO-06-06",
+              "name": "总线仲裁（链式/计数器/独立请求/分布式）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "对比各仲裁方式的优先级、连线复杂度与故障敏感性",
+              "note": "链式查询优先级固定、对故障敏感；独立请求响应快但连线多"
+            },
+            {
+              "id": "C-CO-06-07",
+              "name": "常见总线标准（ISA/PCI/PCIe/AGP/USB/SATA）",
+              "mastery": "了解",
+              "difficulty": "★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "整理各总线标准的数据宽度、速率与拓扑对照表",
+              "note": "PCIe 为串行点对点；USB 支持热插拔；SATA 面向存储"
+            },
+            {
+              "id": "C-CO-06-08",
+              "name": "总线带宽与存储器带宽综合计算",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "计算系统总线带宽与存储器带宽并判断是否匹配",
+              "note": "带宽单位统一；总线带宽不足会限制整体性能"
+            }
+          ]
+        },
+        {
+          "chapterNo": 7,
+          "title": "输入输出系统",
+          "topics": [
+            {
+              "id": "C-CO-07-01",
+              "name": "I/O 系统基本概念",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "绘制 I/O 设备—接口—总线—主机的层次图",
+              "note": "I/O 接口是设备与总线的桥梁，与 I/O 设备不同"
+            },
+            {
+              "id": "C-CO-07-02",
+              "name": "I/O 接口结构与功能",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "设计带数据、状态、控制寄存器的简单 I/O 接口并映射端口地址",
+              "note": "接口功能含数据缓冲、状态报告、控制、地址译码、格式转换"
+            },
+            {
+              "id": "C-CO-07-03",
+              "name": "I/O 端口编址（统一编址/独立编址）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比统一编址（占用内存空间、用访存指令）与独立编址（专用 I/O 指令）",
+              "note": "统一编址无需专用指令但占用地址空间；独立编址需 I/O 指令"
+            },
+            {
+              "id": "C-CO-07-04",
+              "name": "程序查询方式",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "计算查询方式下 CPU 等待与 I/O 时间占比",
+              "note": "CPU 与 I/O 串行工作，CPU 利用率低"
+            },
+            {
+              "id": "C-CO-07-05",
+              "name": "程序中断方式",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "绘制中断请求—响应—服务—返回流程并计算中断开销",
+              "note": "断点保存与恢复；中断隐指令；中断服务程序由软件完成"
+            },
+            {
+              "id": "C-CO-07-06",
+              "name": "中断优先级与中断屏蔽",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "设计中断屏蔽字实现多重中断嵌套并验证优先级",
+              "note": "屏蔽字某位为 1 屏蔽对应中断；高优先级可打断低优先级"
+            },
+            {
+              "id": "C-CO-07-07",
+              "name": "DMA 方式",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "模拟 DMA 控制器周期挪用传送过程并对比中断方式",
+              "note": "DMA 由硬件直接传送、不需 CPU 逐字干预；周期挪用/停止 CPU/交替访存"
+            },
+            {
+              "id": "C-CO-07-08",
+              "name": "I/O 设备：显示器（分辨率/刷新率/显存）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "编程计算显存容量=分辨率×色深、显示带宽=分辨率×刷新率×色深",
+              "note": "色深位数与字节换算；刷新率影响带宽需求"
+            },
+            {
+              "id": "C-CO-07-09",
+              "name": "I/O 设备：磁盘与打印机",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "计算磁盘数据传输率并整理打印机分类（击打/非击打）",
+              "note": "传输率与转速、扇区、磁道相关；打印机按是否击打分"
+            },
+            {
+              "id": "C-CO-07-10",
+              "name": "I/O 方式综合比较",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "编制查询/中断/DMA 在 CPU 干预程度、适用场景、开销上的对比表并算 CPU 占用率",
+              "note": "DMA 适合高速块设备；中断适合随机低速设备；查询最简单但效率低"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "operating-system",
+      "name": "操作系统",
+      "abbr": "OS",
+      "totalTopics": 68,
+      "chapters": [
+        {
+          "chapterNo": 1,
+          "title": "操作系统概述",
+          "topics": [
+            {
+              "id": "C-OS-01-01",
+              "name": "操作系统的概念（资源管理者 / 用户与硬件之间的接口）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用思维导图区分\"资源管理者\"与\"虚拟机扩展\"两种视角",
+              "note": "与并发/并行、系统软件/应用软件概念混淆"
+            },
+            {
+              "id": "C-OS-01-02",
+              "name": "操作系统的特征（并发、共享、虚拟、异步）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "为每个特征各举真实例子（虚拟内存、SPOOLing、多道并发）",
+              "note": "并发≠并行；共享与并发互为存在条件"
+            },
+            {
+              "id": "C-OS-01-03",
+              "name": "操作系统的功能（处理机、存储器、设备、文件、用户接口管理）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对照教材列出五大功能并各配一例",
+              "note": "功能与特征易混，注意区分\"是什么\"与\"具备什么性质\""
+            },
+            {
+              "id": "C-OS-01-04",
+              "name": "操作系统的发展与分类（批处理/分时/实时/网络/分布式/个人计算机/嵌入式）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "制作各类型 OS 对比表（目标、优缺点、响应特性）",
+              "note": "分时系统的\"及时性\"与实时系统的\"及时性\"含义不同"
+            },
+            {
+              "id": "C-OS-01-05",
+              "name": "运行环境：内核态与用户态（核心态/目态、特权指令）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用 C 模拟\"模式位\"检查函数，演示特权指令被拦截",
+              "note": "特权指令只能在内核态执行；用户态可执行非特权指令"
+            },
+            {
+              "id": "C-OS-01-06",
+              "name": "中断与异常（外中断/内中断、中断处理流程）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择/综合应用",
+              "practice": "手写中断处理伪代码：保存现场→执行处理→恢复现场→返回",
+              "note": "中断是外部事件，异常是内部事件；缺页、除零属于异常"
+            },
+            {
+              "id": "C-OS-01-07",
+              "name": "系统调用（分类、执行过程、陷入机制）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择/综合应用",
+              "practice": "用 C 调用 fork/read/write 观察用户态陷入内核的全过程",
+              "note": "库函数≠系统调用；系统调用是用户主动陷入内核的方式"
+            },
+            {
+              "id": "C-OS-01-08",
+              "name": "体系结构：大内核（宏内核）与微内核",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "对比 Linux 宏内核与微内核的消息传递开销与可靠性",
+              "note": "微内核性能较低但可靠、易扩展；宏内核效率高但耦合紧"
+            },
+            {
+              "id": "C-OS-01-09",
+              "name": "体系结构：模块化与外核（exokernel）",
+              "mastery": "了解",
+              "difficulty": "★★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "画出模块化 OS 结构图，标注可动态加载模块",
+              "note": "外核与虚拟机监视器（VMM）职责区别"
+            },
+            {
+              "id": "C-OS-01-10",
+              "name": "程序运行与用户态→内核态切换过程",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "用汇编/伪代码演示 trap 指令触发切换及进程上下文保存",
+              "note": "切换有开销，频繁系统调用影响性能"
+            }
+          ]
+        },
+        {
+          "chapterNo": 2,
+          "title": "进程管理",
+          "topics": [
+            {
+              "id": "C-OS-02-01",
+              "name": "进程的概念与特征（动态性、并发性、独立性、异步性、结构性）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用图描述进程与程序的区别（动态/静态、多次/一次）",
+              "note": "进程是资源分配基本单位，线程是调度基本单位"
+            },
+            {
+              "id": "C-OS-02-02",
+              "name": "进程的状态与转换（三态、五态、七态模型）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择/综合应用",
+              "practice": "画进程状态转换图并标注每次转换的触发事件",
+              "note": "就绪→运行由调度引起；运行→就绪由时间片用完引起；阻塞是主动行为"
+            },
+            {
+              "id": "C-OS-02-03",
+              "name": "进程控制块 PCB（内容、作用、组织方式）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "设计一个简化 PCB 结构体（PID、状态、寄存器、页表指针等）",
+              "note": "创建进程即创建 PCB，PCB 是进程存在的唯一标志"
+            },
+            {
+              "id": "C-OS-02-04",
+              "name": "进程控制原语（创建、终止、阻塞、唤醒、挂起、激活）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "用伪代码实现 fork/wait/exit 语义",
+              "note": "原语不可被中断；阻塞与唤醒必须成对"
+            },
+            {
+              "id": "C-OS-02-05",
+              "name": "线程的概念与实现（用户级/内核级/组合方式）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用 pthread 创建多线程，对比用户级与内核级切换差异",
+              "note": "用户级线程切换不陷入内核；一个用户级线程阻塞会阻塞整个进程"
+            },
+            {
+              "id": "C-OS-02-06",
+              "name": "进程与线程的比较",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "从资源、调度、并发、开销、通信五维列表对比",
+              "note": "线程共享进程地址空间，但每个线程有独立栈和寄存器"
+            },
+            {
+              "id": "C-OS-02-07",
+              "name": "处理机调度的层次（高级/中级/低级调度）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画三级调度关系图，标注发生时机与频率",
+              "note": "中级调度即对换（swap）调度"
+            },
+            {
+              "id": "C-OS-02-08",
+              "name": "调度时机、进程切换与过程",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择/综合应用",
+              "practice": "归纳\"不能调度\"的情形（中断处理中、内核临界区、原子操作）",
+              "note": "调度≠切换；切换有上下文保存开销"
+            },
+            {
+              "id": "C-OS-02-09",
+              "name": "调度算法评价指标（周转时间、带权周转、等待、响应时间）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "用 Python 计算一组进程的四个指标",
+              "note": "周转时间=完成−到达；带权周转=周转/运行时间"
+            },
+            {
+              "id": "C-OS-02-10",
+              "name": "FCFS 与 SJF（短作业优先，含 SRTN）调度算法",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "实现 FCFS/SJF 模拟并画甘特图对比平均等待时间",
+              "note": "非抢占 SJF 平均等待最小；长作业可能饥饿"
+            },
+            {
+              "id": "C-OS-02-11",
+              "name": "优先级调度与高响应比优先（HRRN）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "实现优先级与 HRRN 模拟并比较结果",
+              "note": "优先级分抢占/非抢占；HRRN 响应比=(等待+运行)/运行在等待中动态变化"
+            },
+            {
+              "id": "C-OS-02-12",
+              "name": "时间片轮转（RR）调度算法",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "实现 RR 模拟，调节时间片大小观察周转时间变化",
+              "note": "时间片过大退化为 FCFS，过小切换开销大"
+            },
+            {
+              "id": "C-OS-02-13",
+              "name": "多级反馈队列（MLFQ）调度算法",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择/综合应用",
+              "practice": "用多队列结构模拟 MLFQ 的降级与抢占",
+              "note": "队列优先级、时间片设置与降级规则"
+            },
+            {
+              "id": "C-OS-02-14",
+              "name": "进程同步与互斥、临界区与访问准则",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用代码演示临界区并分析\"空闲让进、忙则等待、有限等待\"三条件",
+              "note": "互斥是同步的一种特殊情况"
+            },
+            {
+              "id": "C-OS-02-15",
+              "name": "信号量与 PV 操作（整型/记录型信号量）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用/算法设计",
+              "practice": "用 C/伪代码实现 semaphore 的 P/V，观察信号量负值的阻塞语义",
+              "note": "信号量负值的绝对值=等待进程数；P/V 必须成对使用"
+            },
+            {
+              "id": "C-OS-02-16",
+              "name": "管程（Monitor）与条件变量",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用条件变量+等待队列描述管程实现，对照 Java synchronized",
+              "note": "管程对进程透明；同一时刻仅一个进程在管程内"
+            },
+            {
+              "id": "C-OS-02-17",
+              "name": "经典问题：生产者-消费者",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "算法设计",
+              "practice": "用信号量实现（LeetCode 1188 设计有界阻塞队列）并测满/空边界",
+              "note": "empty/full 两信号量方向相反；互斥信号量与同步信号量顺序"
+            },
+            {
+              "id": "C-OS-02-18",
+              "name": "经典问题：读者-写者",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "算法设计",
+              "practice": "用信号量实现读优先与写优先两种版本并分析饥饿",
+              "note": "读优先导致写饥饿；需引入写优先策略"
+            },
+            {
+              "id": "C-OS-02-19",
+              "name": "经典问题：哲学家进餐",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "算法设计",
+              "practice": "用信号量+至多四人/资源有序策略实现（LeetCode 1226 哲学家进餐）",
+              "note": "直接左右叉会造成死锁；需破坏循环等待"
+            },
+            {
+              "id": "C-OS-02-20",
+              "name": "死锁的概念与四个必要条件",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "举出互斥、请求并保持、不可剥夺、循环等待的实例",
+              "note": "必要条件不是充分条件，四者同时成立也未必死锁"
+            },
+            {
+              "id": "C-OS-02-21",
+              "name": "死锁预防（破坏四个必要条件）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "针对每个条件给出一种破坏策略",
+              "note": "破坏循环等待常用资源有序分配法"
+            },
+            {
+              "id": "C-OS-02-22",
+              "name": "死锁避免与银行家算法",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用/算法设计",
+              "practice": "实现银行家算法，求安全序列并判断请求是否可满足",
+              "note": "安全状态一定无死锁，无死锁不一定安全"
+            },
+            {
+              "id": "C-OS-02-23",
+              "name": "死锁检测与解除（资源分配图、化简）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "用资源分配图化简判环，给出检测与解除流程",
+              "note": "检测时机与开销；解除可剥夺资源/撤销进程/回退"
+            }
+          ]
+        },
+        {
+          "chapterNo": 3,
+          "title": "内存管理",
+          "topics": [
+            {
+              "id": "C-OS-03-01",
+              "name": "内存管理基础：装入与链接（绝对/可重定位/动态运行时装入、静态/动态链接）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "说明三种装入方式的地址生成时机与适用场景",
+              "note": "动态链接与动态运行时装入是两回事"
+            },
+            {
+              "id": "C-OS-03-02",
+              "name": "逻辑地址与物理地址、地址重定位",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "用\"基址寄存器+逻辑地址\"计算物理地址",
+              "note": "静态重定位程序运行中不可移动，动态重定位可移动"
+            },
+            {
+              "id": "C-OS-03-03",
+              "name": "内存保护（界地址寄存器、越界检查）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用代码模拟上下界检查并触发越界异常",
+              "note": "重定位寄存器与界地址寄存器需配合使用"
+            },
+            {
+              "id": "C-OS-03-04",
+              "name": "连续分配：单一连续分配与固定分区分配",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画出固定分区内部碎片示意图",
+              "note": "固定分区存在内部碎片，分区大小不灵活"
+            },
+            {
+              "id": "C-OS-03-05",
+              "name": "动态分区分配算法（首次/最佳/最坏/邻近适应）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用/算法设计",
+              "practice": "用空闲链表实现四种算法并比较外部碎片量",
+              "note": "最佳适应产生最多外部碎片；邻近适应从上次位置继续查找"
+            },
+            {
+              "id": "C-OS-03-06",
+              "name": "分页管理（页表、地址变换、两级页表）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "手算逻辑地址→物理地址（页号+页内偏移）并算页表项大小",
+              "note": "分页有页内碎片；页表项大小与页框大小无关"
+            },
+            {
+              "id": "C-OS-03-07",
+              "name": "分段管理（段表、地址变换、共享与保护）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "手算段式地址变换并做段长越界检查",
+              "note": "段是逻辑单位，便于共享与保护，无内部碎片但有外部碎片"
+            },
+            {
+              "id": "C-OS-03-08",
+              "name": "段页式管理",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "说明段页式\"先查段表再查页表\"的两次访存过程",
+              "note": "段页式地址变换次数多，需 TLB 加速"
+            },
+            {
+              "id": "C-OS-03-09",
+              "name": "虚拟内存概念与局部性原理",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用程序访问模式（数组遍历/循环）说明时间与空间局部性",
+              "note": "虚拟内存以局部性原理为前提"
+            },
+            {
+              "id": "C-OS-03-10",
+              "name": "请求分页管理（页表扩充字段、缺页中断、地址变换）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "模拟一次缺页中断的完整处理流程",
+              "note": "缺页属于内中断；页表项含有效位/访问位/修改位/外存地址"
+            },
+            {
+              "id": "C-OS-03-11",
+              "name": "页面置换算法：FIFO / LRU / OPT",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用/算法设计",
+              "practice": "实现三种算法计算缺页率（LeetCode 146 LRU 缓存）",
+              "note": "FIFO 存在 Belady 异常；OPT 无法实现仅作评价基准"
+            },
+            {
+              "id": "C-OS-03-12",
+              "name": "CLOCK 与改进型 CLOCK 置换算法",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "实现简单时钟置换并统计缺页次数",
+              "note": "改进型 CLOCK 综合考虑访问位与修改位"
+            },
+            {
+              "id": "C-OS-03-13",
+              "name": "抖动（颠簸）与工作集",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用\"缺页率随驻留集大小变化\"曲线说明抖动成因",
+              "note": "工作集窗口 Δ 与程序局部性阶段相关"
+            },
+            {
+              "id": "C-OS-03-14",
+              "name": "页面分配策略与调入策略（固定/可变分配、局部/全局置换）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比四种分配-置换组合的优缺点",
+              "note": "全局置换会影响其他进程；分配策略与置换策略需匹配"
+            }
+          ]
+        },
+        {
+          "chapterNo": 4,
+          "title": "文件管理",
+          "topics": [
+            {
+              "id": "C-OS-04-01",
+              "name": "文件与文件系统的基本概念",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "梳理\"文件—目录—文件系统\"三者关系",
+              "note": "文件是逻辑概念，物理载体是外存块"
+            },
+            {
+              "id": "C-OS-04-02",
+              "name": "文件逻辑结构（无结构/顺序/索引/索引顺序）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "为不同应用（日志/数据库）选择合适逻辑结构",
+              "note": "逻辑结构与物理结构是不同维度"
+            },
+            {
+              "id": "C-OS-04-03",
+              "name": "目录结构（单级/两级/树形/无环图目录）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画树形目录并演示绝对/相对路径解析",
+              "note": "无环图目录用于实现文件共享"
+            },
+            {
+              "id": "C-OS-04-04",
+              "name": "文件控制块 FCB 与索引结点（inode）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "设计一个简化 inode 结构（含索引指针）",
+              "note": "目录项检索优化用索引结点；分磁盘 inode 与内存 inode"
+            },
+            {
+              "id": "C-OS-04-05",
+              "name": "文件物理结构：连续分配",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "分析连续分配的随机访问能力与碎片问题",
+              "note": "连续分配不利于文件动态扩展"
+            },
+            {
+              "id": "C-OS-04-06",
+              "name": "文件物理结构：链接分配（隐式链接 / 显式链接 FAT）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "用 FAT 表计算文件的块序列",
+              "note": "隐式链接只能顺序访问；FAT 表常驻内存支持随机访问"
+            },
+            {
+              "id": "C-OS-04-07",
+              "name": "文件物理结构：索引分配（单级/多级/混合索引）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "用多级索引计算最大文件大小（UNIX 混合索引）",
+              "note": "混合索引的间接块数计算易错"
+            },
+            {
+              "id": "C-OS-04-08",
+              "name": "文件系统实现（层次结构、打开文件表、基本文件操作）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画文件系统层次图，区分系统打开文件表与进程打开文件表",
+              "note": "打开文件表项共享与引用计数"
+            },
+            {
+              "id": "C-OS-04-09",
+              "name": "磁盘空间管理（位示图、空闲链表、成组链接、空闲表）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用/算法设计",
+              "practice": "用位示图实现块的分配与回收，计算字号与位号",
+              "note": "位示图\"字号×字长+位号\"换算易错"
+            },
+            {
+              "id": "C-OS-04-10",
+              "name": "文件共享与保护（硬/软链接、访问控制表、权限矩阵）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "设计基于访问控制表的权限矩阵",
+              "note": "硬链接共享 inode，软链接存放路径；删除语义不同"
+            }
+          ]
+        },
+        {
+          "chapterNo": 5,
+          "title": "输入输出管理",
+          "topics": [
+            {
+              "id": "C-OS-05-01",
+              "name": "I/O 设备的概念、分类与设备控制器",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "按传输速率、信息交换单位对设备分类",
+              "note": "设备控制器管理一组设备，通道进一步减轻 CPU 负担"
+            },
+            {
+              "id": "C-OS-05-02",
+              "name": "I/O 控制方式：程序查询（轮询）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "写轮询方式读设备的伪代码",
+              "note": "CPU 与设备串行、CPU 利用率低"
+            },
+            {
+              "id": "C-OS-05-03",
+              "name": "I/O 控制方式：中断驱动",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择/综合应用",
+              "practice": "描述\"每传一字中断一次\"的流程与 CPU 介入点",
+              "note": "每字节一次中断，中断开销大"
+            },
+            {
+              "id": "C-OS-05-04",
+              "name": "I/O 控制方式：DMA",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "对比 DMA 与中断方式传一个数据块的流程",
+              "note": "DMA 以数据块为单位，仅在开始/结束中断 CPU"
+            },
+            {
+              "id": "C-OS-05-05",
+              "name": "I/O 控制方式：通道（I/O 处理机）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "说明通道如何控制多台设备并行工作",
+              "note": "通道是硬件部件，可执行通道程序"
+            },
+            {
+              "id": "C-OS-05-06",
+              "name": "I/O 软件层次结构（用户层/设备独立性/设备驱动/中断处理）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画 I/O 软件四层结构并标注各层职责",
+              "note": "设备独立性软件提供统一接口，驱动程序直接操作硬件"
+            },
+            {
+              "id": "C-OS-05-07",
+              "name": "缓冲区管理（单缓冲/双缓冲/循环缓冲/缓冲池）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "综合应用",
+              "practice": "计算单缓冲与双缓冲处理一批数据的耗时",
+              "note": "缓冲解决 CPU 与 I/O 速度不匹配，减少中断频率"
+            },
+            {
+              "id": "C-OS-05-08",
+              "name": "磁盘调度算法：FCFS 与 SSTF",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用/算法设计",
+              "practice": "实现 FCFS/SSTF 并计算磁头移动总距离与平均寻道长度",
+              "note": "SSTF 可能导致远端请求饥饿"
+            },
+            {
+              "id": "C-OS-05-09",
+              "name": "磁盘调度算法：SCAN 与 C-SCAN",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "综合应用/算法设计",
+              "practice": "实现 SCAN/C-SCAN 并比较磁头移动距离",
+              "note": "SCAN 到端点才折返；C-SCAN 单向服务回程不服务"
+            },
+            {
+              "id": "C-OS-05-10",
+              "name": "SPOOLing 技术（假脱机）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用输入井/输出井描述共享打印机的过程",
+              "note": "用磁盘模拟独占设备为共享设备，提高利用率"
+            },
+            {
+              "id": "C-OS-05-11",
+              "name": "磁盘管理（格式化、分区、引导块、坏块处理）",
+              "mastery": "了解",
+              "difficulty": "★★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "描述磁盘低级格式化到逻辑格式化的流程",
+              "note": "引导块、分区表与坏块标记（扇区保留/扇区备用）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "computer-network",
+      "name": "计算机网络",
+      "abbr": "CN",
+      "totalTopics": 89,
+      "chapters": [
+        {
+          "chapterNo": 1,
+          "title": "计算机网络体系结构",
+          "topics": [
+            {
+              "id": "C-CN-01-01",
+              "name": "计算机网络的概念、组成（资源子网/通信子网）与功能",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "画一张「资源子网＋通信子网」组成图，标注主机、终端、交换设备、链路",
+              "note": "资源子网＝主机与软件资源，通信子网＝交换设备与链路，勿混淆"
+            },
+            {
+              "id": "C-CN-01-02",
+              "name": "计算机网络的分类（按范围、拓扑、交换方式、使用者）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "用表格对比 LAN/MAN/WAN/PAN 与星型/总线/环型/网状拓扑",
+              "note": "按交换方式分电路/报文/分组，易与拓扑分类混用"
+            },
+            {
+              "id": "C-CN-01-03",
+              "name": "网络性能指标：速率、带宽、吞吐量、时延、往返时延 RTT、利用率",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "写脚本按给定链路速率与分组大小计算发送时延与吞吐量",
+              "note": "带宽是「最高速率」而非实际吞吐；单位换算 1Mb/s=10^6b/s"
+            },
+            {
+              "id": "C-CN-01-04",
+              "name": "时延的四个组成部分（发送、传播、处理、排队）与带宽时延积",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "编写函数计算总时延，并用带宽时延积解释「管道容量」",
+              "note": "传播时延取决于介质与距离，与发送时延无关；排队时延随负载变化"
+            },
+            {
+              "id": "C-CN-01-05",
+              "name": "分层结构、协议、接口、服务",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "画「协议是水平的、服务是垂直的」示意图并逐层标注 SAP",
+              "note": "协议是同级对等实体间规则，服务是下层向上层提供，切勿颠倒"
+            },
+            {
+              "id": "C-CN-01-06",
+              "name": "OSI 七层参考模型及各层功能",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "逐层列出 PDU 名称与典型协议/设备，制作对照表",
+              "note": "表示层/会话层在 TCP/IP 中并入应用层；各层 PDU 术语易错"
+            },
+            {
+              "id": "C-CN-01-07",
+              "name": "TCP/IP 四层模型及各层协议",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用 Wireshark 抓包，按 Ethernet/IP/TCP/HTTP 层层展开对应模型",
+              "note": "TCP/IP 网络接口层对应 OSI 物理层＋数据链路层"
+            },
+            {
+              "id": "C-CN-01-08",
+              "name": "五层体系结构（物理、数据链路、网络、传输、应用）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "将某个 HTTP 请求的数据流按五层逐层封装并画图",
+              "note": "五层是教学折中模型，考试以五层为主、需能映射到 OSI"
+            },
+            {
+              "id": "C-CN-01-09",
+              "name": "封装与解封装、对等通信、协议数据单元 PDU",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手写一段「封装流程模拟」，每层加头部并打印最终帧长度",
+              "note": "每层只加本层控制信息；解封装顺序与封装相反"
+            },
+            {
+              "id": "C-CN-01-10",
+              "name": "实体、协议、服务、服务访问点 SAP 的关系",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "以传输层端口为例说明 SAP，画协议栈与 SAP 对应关系",
+              "note": "服务是通过 SAP 提供的，上层只能看见服务而非内部实现"
+            },
+            {
+              "id": "C-CN-01-11",
+              "name": "面向连接与无连接服务、可靠与不可靠传输",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比 TCP（面向连接可靠）与 UDP（无连接不可靠）的服务语义",
+              "note": "「面向连接」不等于「可靠」，二者是不同维度"
+            },
+            {
+              "id": "C-CN-01-12",
+              "name": "网络标准化组织与相关 RFC 的作用",
+              "mastery": "了解",
+              "difficulty": "★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "查阅 RFC 791（IP）、RFC 793（TCP）标题与摘要",
+              "note": "只需了解 ISO/IEEE/IETF 分工，不深入细节"
+            }
+          ]
+        },
+        {
+          "chapterNo": 2,
+          "title": "物理层",
+          "topics": [
+            {
+              "id": "C-CN-02-01",
+              "name": "物理层的基本概念与四大功能（接口、传输、管理等）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "列出物理层四大特性：机械、电气、功能、过程",
+              "note": "物理层传输单位是比特，不负责差错控制之外的帧语义"
+            },
+            {
+              "id": "C-CN-02-02",
+              "name": "数据通信系统模型（信源、信道、信宿、噪声）",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画出单工/半双工/全双工通信示意图",
+              "note": "半双工不能同时双向传输，易与全双工混淆"
+            },
+            {
+              "id": "C-CN-02-03",
+              "name": "码元、波特率（码元速率）与比特率及其换算",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "编写换算函数：给定码元状态数 M 与波特率求比特率",
+              "note": "比特率＝波特率×log2(M)，M 为码元种类数"
+            },
+            {
+              "id": "C-CN-02-04",
+              "name": "奈奎斯特定理（无噪声信道极限速率）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "写代码计算 2W·log2(V) 并给出常见 W、V 组合结果",
+              "note": "公式针对理想低通信道，勿与香农定理叠加误用"
+            },
+            {
+              "id": "C-CN-02-05",
+              "name": "香农定理（有噪声信道极限速率）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 C=W·log2(1+S/N) 计算，并将 dB 转线性信噪比",
+              "note": "信噪比常给 dB，需先换底；香农给上限不能超"
+            },
+            {
+              "id": "C-CN-02-06",
+              "name": "编码方式：归零、不归零、曼彻斯特、差分曼彻斯特",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "为给定比特串手绘四种编码波形并做对比",
+              "note": "曼彻斯特每位中间必跳变，编码效率 50%；差分看起始是否跳变"
+            },
+            {
+              "id": "C-CN-02-07",
+              "name": "调制方式：ASK、FSK、PSK、QAM",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画 ASK/FSK/PSK 波形示意，说明 QAM 星座图点数与比特关系",
+              "note": "QAM-16 每码元 4 比特；调制属频带传输"
+            },
+            {
+              "id": "C-CN-02-08",
+              "name": "有线传输介质：双绞线、同轴电缆、光纤",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "制作介质对照表（带宽、抗干扰、距离、成本）",
+              "note": "单模光纤传输距离远、成本高；多模适合短距"
+            },
+            {
+              "id": "C-CN-02-09",
+              "name": "无线传输介质：无线电波、微波、红外",
+              "mastery": "了解",
+              "difficulty": "★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "列举微波地面中继与卫星通信特点",
+              "note": "无线介质共享，需配合介质访问控制"
+            },
+            {
+              "id": "C-CN-02-10",
+              "name": "频分复用 FDM",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "画频带划分图，计算总带宽与保护带",
+              "note": "各路信号同时占用不同频段，需保护间隔"
+            },
+            {
+              "id": "C-CN-02-11",
+              "name": "时分复用 TDM 与统计时分复用 STDM",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "画 TDM 时隙分配图，对比 STDM 动态分配",
+              "note": "TDM 时隙固定可能浪费，STDM 按需分配需标识"
+            },
+            {
+              "id": "C-CN-02-12",
+              "name": "波分复用 WDM 与密集波分 DWDM",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "说明 WDM 是「光纤上的频分复用」并画出合波/分波器",
+              "note": "各波长互不干扰，本质仍是频分思想"
+            },
+            {
+              "id": "C-CN-02-13",
+              "name": "码分复用 CDM / 码分多址 CDMA",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 Python 实现 CDMA 内积解码：给定码片序列还原各站数据",
+              "note": "码片序列需正交；内积结果的正负判定比特 1/0"
+            },
+            {
+              "id": "C-CN-02-14",
+              "name": "物理层设备：中继器与集线器",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画集线器星型连接图，说明其广播与冲突特性",
+              "note": "集线器工作在物理层，所有端口同属一个冲突域"
+            }
+          ]
+        },
+        {
+          "chapterNo": 3,
+          "title": "数据链路层",
+          "topics": [
+            {
+              "id": "C-CN-03-01",
+              "name": "数据链路层功能（成帧、差错控制、流量控制、介质访问控制）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "列出链路与数据链路区别，画出结点-链路-结点模型",
+              "note": "「链路」是物理线路，「数据链路」含协议与控制"
+            },
+            {
+              "id": "C-CN-03-02",
+              "name": "组帧方法：字符计数、字节填充、零比特填充、违规编码",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "编写零比特填充/去填充函数（连续 5 个 1 后插 0）",
+              "note": "零比特填充用于 HDLC；字节填充用于 PPP 转义"
+            },
+            {
+              "id": "C-CN-03-03",
+              "name": "差错控制概述：检错与纠错",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比检错重发 ARQ 与前向纠错 FEC 的适用场景",
+              "note": "检错只判错不定位，纠错可定位并纠正"
+            },
+            {
+              "id": "C-CN-03-04",
+              "name": "奇偶校验（奇校验/偶校验）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "为字节序列生成校验位并验证检错能力",
+              "note": "只能检出奇数位错，无法发现偶数位错"
+            },
+            {
+              "id": "C-CN-03-05",
+              "name": "循环冗余校验 CRC",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 Python 实现模 2 除法计算 CRC 余数并附到帧尾",
+              "note": "运算用模 2 除法（异或），生成多项式最高位隐含"
+            },
+            {
+              "id": "C-CN-03-06",
+              "name": "海明码（纠错码）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "编写海明码编码与校验位计算，验证纠正 1 位错",
+              "note": "校验位在 2 的幂位置；2^k ≥ n+k+1 确定冗余位数"
+            },
+            {
+              "id": "C-CN-03-07",
+              "name": "流量控制与可靠传输机制概述",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "画发送窗口/接收窗口示意，说明序号空间约束",
+              "note": "流量控制是端到端速率匹配，与拥塞控制不同层"
+            },
+            {
+              "id": "C-CN-03-08",
+              "name": "停止-等待协议",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "实现停等协议状态机：发送→等待 ACK→超时重传",
+              "note": "需 1 位序号；信道利用率低需计算 U=Td/(Td+RTT+Ta)"
+            },
+            {
+              "id": "C-CN-03-09",
+              "name": "后退 N 帧协议 GBN",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "实现 GBN 发送窗口与累积确认，模拟丢包重传",
+              "note": "接收窗口为 1；出错回退重传后续所有帧"
+            },
+            {
+              "id": "C-CN-03-10",
+              "name": "选择重传协议 SR",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "实现 SR 逐帧确认与乱序缓存，模拟单帧重传",
+              "note": "接收窗口>1，需缓存乱序帧；窗口≤序号空间一半"
+            },
+            {
+              "id": "C-CN-03-11",
+              "name": "滑动窗口机制与窗口大小约束",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "推导 GBN/SR 窗口上限并写代码校验序号回绕",
+              "note": "序号空间不足会导致新旧帧混淆，需 2^n 约束"
+            },
+            {
+              "id": "C-CN-03-12",
+              "name": "信道划分介质访问控制（FDMA/TDMA/CDMA）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比四种多路访问思想并画出适用场景",
+              "note": "属静态划分，低负载时可能浪费信道"
+            },
+            {
+              "id": "C-CN-03-13",
+              "name": "CSMA/CD 载波监听多路访问/冲突检测",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "计算最小帧长与争用期 2τ，模拟二进制指数退避",
+              "note": "先听后发、边发边听、冲突停发；半双工以太网适用"
+            },
+            {
+              "id": "C-CN-03-14",
+              "name": "CSMA/CA 载波监听多路访问/冲突避免",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "说明 RTS/CTS 与 ACK 机制，画出 802.11 接入流程",
+              "note": "无线不能边发边听，故用「避免」而非「检测」"
+            },
+            {
+              "id": "C-CN-03-15",
+              "name": "令牌传递访问（令牌环、令牌总线）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "描述令牌环令牌与优先级的传递规则",
+              "note": "令牌控制有序访问，无冲突但有令牌维护开销"
+            },
+            {
+              "id": "C-CN-03-16",
+              "name": "局域网 LAN 与以太网体系",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "列出 802.3 以太网标准与速率演进",
+              "note": "以太网逻辑拓扑为总线、物理常为星型"
+            },
+            {
+              "id": "C-CN-03-17",
+              "name": "以太网 MAC 帧格式与 MAC 地址",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 Wireshark 查看 MAC 帧各字段，标注 48 位地址",
+              "note": "前导码不计入帧长；最小帧 64B、最大 1518B"
+            },
+            {
+              "id": "C-CN-03-18",
+              "name": "交换机自学习与生成树协议 STP",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "模拟交换机 MAC 地址表学习与转发/泛洪决策",
+              "note": "未学到目的地址则泛洪；STP 消除环路广播风暴"
+            },
+            {
+              "id": "C-CN-03-19",
+              "name": "冲突域与广播域辨析",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "画集线器/交换机/路由器组网图并标注冲突域/广播域数量",
+              "note": "集线器不隔离冲突域，交换机隔离冲突域不隔离广播域"
+            },
+            {
+              "id": "C-CN-03-20",
+              "name": "PPP 协议与 HDLC 协议",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比 PPP 帧格式与 HDLC 帧格式及填充方式",
+              "note": "PPP 面向字节、无纠错无序号，用于点对点接入"
+            }
+          ]
+        },
+        {
+          "chapterNo": 4,
+          "title": "网络层",
+          "topics": [
+            {
+              "id": "C-CN-04-01",
+              "name": "网络层功能与服务（转发、路由、拥塞控制、异构互联）",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "画网络层「尽力而为交付」服务示意",
+              "note": "网络层不保证可靠有序，可靠性由传输层承担"
+            },
+            {
+              "id": "C-CN-04-02",
+              "name": "路由与转发的区别、路由表与转发表",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "用最长前缀匹配手工查表，模拟一次分组转发",
+              "note": "路由是选路（控制平面），转发是查表（数据平面）"
+            },
+            {
+              "id": "C-CN-04-03",
+              "name": "静态路由与动态路由",
+              "mastery": "理解",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比静态配置与动态协议在开销、适应性上的差异",
+              "note": "静态路由适合小网、无自适应能力"
+            },
+            {
+              "id": "C-CN-04-04",
+              "name": "距离-向量路由算法",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算 Bellman-Ford 迭代更新距离向量表",
+              "note": "存在「坏消息传得慢」与计数到无穷问题"
+            },
+            {
+              "id": "C-CN-04-05",
+              "name": "链路状态路由算法",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 Dijkstra 计算最短路径树，模拟 OSPF 泛洪",
+              "note": "需全局拓扑信息，收敛快但计算与存储开销大"
+            },
+            {
+              "id": "C-CN-04-06",
+              "name": "IPv4 分组格式（首部字段）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "逐字段解析首部，计算首部长度、总长度与分片偏移",
+              "note": "首部长度单位 4B；片偏移单位 8B；TTL 每跳减 1"
+            },
+            {
+              "id": "C-CN-04-07",
+              "name": "IPv4 地址分类（A/B/C/D/E 类）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "编写函数根据首字节判断地址类别与默认掩码",
+              "note": "127 为环回；D 类组播、E 类保留，勿当主机地址"
+            },
+            {
+              "id": "C-CN-04-08",
+              "name": "子网划分与子网掩码",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "给定网段与子网数，写代码计算子网掩码、网络/广播地址、可用主机数",
+              "note": "主机数=2^h−2；网络号与广播地址不可分配"
+            },
+            {
+              "id": "C-CN-04-09",
+              "name": "CIDR 无分类编址与路由聚合",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "综合应用",
+              "practice": "实现最长前缀匹配，计算多个子网的聚合超网",
+              "note": "前缀长度决定块大小；聚合需连续且对齐边界"
+            },
+            {
+              "id": "C-CN-04-10",
+              "name": "NAT 网络地址转换",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "模拟 NAT 表：内网 IP:端口 ↔ 公网 IP:端口映射",
+              "note": "NAPT 靠端口复用；破坏端到端透明性"
+            },
+            {
+              "id": "C-CN-04-11",
+              "name": "ARP 地址解析协议",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "抓包观察 ARP 请求/应答，解释同网段与跨网段解析差异",
+              "note": "跨网段时解析的是默认网关 MAC，而非目的主机 MAC"
+            },
+            {
+              "id": "C-CN-04-12",
+              "name": "DHCP 动态主机配置协议",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画出 Discover-Offer-Request-ACK 四步交互",
+              "note": "DHCP 基于 UDP，客户端初始无 IP 靠广播"
+            },
+            {
+              "id": "C-CN-04-13",
+              "name": "ICMP 网际控制报文协议",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 ping/traceroute 抓包分析 Echo 与 Time Exceeded 报文",
+              "note": "ICMP 封装在 IP 中；差错报告不再产生差错报文"
+            },
+            {
+              "id": "C-CN-04-14",
+              "name": "IPv6 地址与首部特点",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比 IPv4/IPv6 首部字段与地址长度、冒号十六进制表示",
+              "note": "IPv6 固定 40B 首部、无校验和、无分片（源端分片）"
+            },
+            {
+              "id": "C-CN-04-15",
+              "name": "路由协议 RIP",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手算 RIP 距离向量更新，注意 16 表示不可达",
+              "note": "基于 UDP、跳数为度量、最大 15 跳"
+            },
+            {
+              "id": "C-CN-04-16",
+              "name": "路由协议 OSPF",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "画出区域划分与 LSA 泛洪，说明 DR/BDR 选举",
+              "note": "基于 IP、链路状态、用 Dijkstra，支持区域分层"
+            },
+            {
+              "id": "C-CN-04-17",
+              "name": "路由协议 BGP",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "说明 AS 间路径向量与 eBGP/iBGP 区别",
+              "note": "BGP 基于 TCP，是路径向量协议而非距离向量"
+            },
+            {
+              "id": "C-CN-04-18",
+              "name": "IP 组播与 IGMP",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "说明 D 类地址与 IGMP 加入/离开组播组流程",
+              "note": "组播地址只作目的地址；IGMP 管理组成员关系"
+            },
+            {
+              "id": "C-CN-04-19",
+              "name": "移动 IP",
+              "mastery": "了解",
+              "difficulty": "★★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "描述家乡代理、转交地址与隧道转发过程",
+              "note": "移动 IP 解决主机移动时的地址不变性"
+            },
+            {
+              "id": "C-CN-04-20",
+              "name": "网络层设备：路由器结构与功能",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "拆解路由器输入/输出端口、交换结构、路由处理器",
+              "note": "路由器隔离广播域；逐跳转发 TTL 递减"
+            },
+            {
+              "id": "C-CN-04-21",
+              "name": "虚拟专用网 VPN 与 IP 隧道",
+              "mastery": "了解",
+              "difficulty": "★★",
+              "frequency": "低",
+              "questionType": "选择",
+              "practice": "说明隧道封装：内层私有 IP 包封装进外层公网 IP 包",
+              "note": "VPN 利用公网传输私有流量，需加密与隧道"
+            }
+          ]
+        },
+        {
+          "chapterNo": 5,
+          "title": "传输层",
+          "topics": [
+            {
+              "id": "C-CN-05-01",
+              "name": "传输层功能、端口号与复用/分用",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "列出常见端口（20/21/25/53/80/110/443）并说明复用分用",
+              "note": "端口标识应用进程；熟知端口 0–1023"
+            },
+            {
+              "id": "C-CN-05-02",
+              "name": "UDP 协议（首部、特点、适用场景）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "解析 8B UDP 首部，计算伪首部校验和",
+              "note": "UDP 无连接不可靠、无拥塞控制，首部仅 8B"
+            },
+            {
+              "id": "C-CN-05-03",
+              "name": "TCP 报文段格式（首部字段）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "逐字段标注 seq/ack/标志位/窗口/首部长度",
+              "note": "首部长度单位 4B；确认号是期望收到的下一个字节"
+            },
+            {
+              "id": "C-CN-05-04",
+              "name": "TCP 连接管理：三次握手",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "实现三次握手状态机，画 SYN/SYN-ACK/ACK 时序",
+              "note": "第三次握手可携带数据；SYN 占 1 个序号"
+            },
+            {
+              "id": "C-CN-05-05",
+              "name": "TCP 连接管理：四次挥手",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "画 FIN/ACK 四次挥手与 TIME_WAIT 状态图",
+              "note": "半关闭导致四次；TIME_WAIT 等待 2MSL"
+            },
+            {
+              "id": "C-CN-05-06",
+              "name": "TCP 可靠传输（序号、确认、重传）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "模拟累计确认与超时重传，计算有效吞吐",
+              "note": "TCP 是字节流编号，非报文编号"
+            },
+            {
+              "id": "C-CN-05-07",
+              "name": "TCP 流量控制（滑动窗口）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "按接收窗口 rwnd 计算可发送字节数，模拟零窗口探测",
+              "note": "流量控制针对接收方缓冲，与拥塞控制独立"
+            },
+            {
+              "id": "C-CN-05-08",
+              "name": "TCP 拥塞控制：慢开始与拥塞避免",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "绘制 cwnd 随时间变化曲线，模拟门限调整",
+              "note": "慢开始指数增长、拥塞避免线性增长；超时后 ssthresh 减半"
+            },
+            {
+              "id": "C-CN-05-09",
+              "name": "TCP 快重传与快恢复",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "模拟 3 个重复 ACK 触发快重传并进入快恢复",
+              "note": "快重传不等待超时；快恢复后从 ssthresh 继续而非回到 1"
+            },
+            {
+              "id": "C-CN-05-10",
+              "name": "TCP 超时重传时间 RTT 估计（加权平均）",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择、综合应用",
+              "practice": "用 RTT 加权公式迭代计算 RTO",
+              "note": "RTO 依赖平滑 RTT 与偏差，Karn 算法处理重传样本"
+            },
+            {
+              "id": "C-CN-05-11",
+              "name": "TCP 连接状态机",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "画出 LISTEN/ESTABLISHED/TIME_WAIT 等主要状态迁移",
+              "note": "状态迁移需结合报文与事件，勿死记"
+            },
+            {
+              "id": "C-CN-05-12",
+              "name": "TCP 与 UDP 对比及选择依据",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "制作对比表（连接、可靠、有序、开销、适用）",
+              "note": "实时音视频偏好 UDP，文件传输偏好 TCP"
+            }
+          ]
+        },
+        {
+          "chapterNo": 6,
+          "title": "应用层",
+          "topics": [
+            {
+              "id": "C-CN-06-01",
+              "name": "应用层概述与客户/服务器模型",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "编写一个简易 TCP 客户端/服务器回显程序",
+              "note": "服务器被动监听、客户端主动发起；C/S 可扩展性受限"
+            },
+            {
+              "id": "C-CN-06-02",
+              "name": "P2P 对等模型",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "说明 BitTorrent 分块交换与节点对等特性",
+              "note": "P2P 无固定服务器角色，可扩展性强但管理难"
+            },
+            {
+              "id": "C-CN-06-03",
+              "name": "DNS 域名系统（层次命名、域名服务器）",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "画出根/顶级/权威/本地域名服务器层次结构",
+              "note": "域名到 IP，分布式数据库；根服务器不直接给最终 IP"
+            },
+            {
+              "id": "C-CN-06-04",
+              "name": "DNS 解析过程（递归与迭代）与缓存",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 dig/nslookup 抓包观察递归与迭代查询差异",
+              "note": "主机到本地用递归，本地到其他服务器常用迭代"
+            },
+            {
+              "id": "C-CN-06-05",
+              "name": "FTP 文件传输协议",
+              "mastery": "理解",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "抓包观察控制连接 21 与数据连接 20 的分离",
+              "note": "FTP 用两条 TCP 连接；控制与数据分离"
+            },
+            {
+              "id": "C-CN-06-06",
+              "name": "电子邮件系统与 SMTP",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "抓包观察 SMTP 命令/应答，说明邮件发送流程",
+              "note": "SMTP 用于发送与服务器间传递，只能传 ASCII（需 MIME）"
+            },
+            {
+              "id": "C-CN-06-07",
+              "name": "邮件读取协议 POP3 与 IMAP",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "中",
+              "questionType": "选择",
+              "practice": "对比 POP3 下载删除与 IMAP 服务器端管理",
+              "note": "POP3 简单、IMAP 支持多端同步与文件夹"
+            },
+            {
+              "id": "C-CN-06-08",
+              "name": "WWW 与 HTTP 协议",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "手写简易 HTTP server，处理 GET 请求并返回 HTML",
+              "note": "HTTP 无状态、基于 TCP，默认端口 80"
+            },
+            {
+              "id": "C-CN-06-09",
+              "name": "HTTP 报文格式、方法、状态码与持久连接",
+              "mastery": "掌握",
+              "difficulty": "★★",
+              "frequency": "高",
+              "questionType": "选择、综合应用",
+              "practice": "用 Wireshark 分析请求/响应报文与状态码含义",
+              "note": "1.1 默认持久连接；状态码 200/301/404/500 含义"
+            },
+            {
+              "id": "C-CN-06-10",
+              "name": "常见应用层协议与端口汇总",
+              "mastery": "掌握",
+              "difficulty": "★",
+              "frequency": "高",
+              "questionType": "选择",
+              "practice": "制作协议-端口-传输层-功能对照表并背诵",
+              "note": "HTTP80/HTTPS443/FTP21/DNS53/SMTP25/POP3-110/IMAP-143"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

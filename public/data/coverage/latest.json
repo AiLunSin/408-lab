@@ -1,0 +1,204 @@
+{
+ "generatedAt": "2026-12-04T13:48:57.095Z",
+ "source": {
+  "syllabus": "platform/data/syllabus/2026.json",
+  "anki": "public/data/anki/26408-cards.json"
+ },
+ "note": "卡片按“课程 + 规范化章节标题”映射到考纲章节（章节级覆盖）；未匹配计为未映射。",
+ "totals": {
+  "cards": 2876,
+  "unmapped": 0,
+  "chaptersWithCards": 24,
+  "chaptersTotal": 26
+ },
+ "perCourse": {
+  "data-structure": {
+   "name": "数据结构",
+   "cardsTotal": 1074,
+   "chaptersWithCards": 7,
+   "chaptersTotal": 8,
+   "chapters": [
+    {
+     "chapterNo": 1,
+     "title": "绪论",
+     "cardCount": 49,
+     "topicCount": 10
+    },
+    {
+     "chapterNo": 2,
+     "title": "线性表",
+     "cardCount": 152,
+     "topicCount": 15
+    },
+    {
+     "chapterNo": 3,
+     "title": "栈、队列和数组",
+     "cardCount": 210,
+     "topicCount": 13
+    },
+    {
+     "chapterNo": 4,
+     "title": "串",
+     "cardCount": 0,
+     "topicCount": 7
+    },
+    {
+     "chapterNo": 5,
+     "title": "树与二叉树",
+     "cardCount": 283,
+     "topicCount": 19
+    },
+    {
+     "chapterNo": 6,
+     "title": "图",
+     "cardCount": 122,
+     "topicCount": 15
+    },
+    {
+     "chapterNo": 7,
+     "title": "查找",
+     "cardCount": 140,
+     "topicCount": 12
+    },
+    {
+     "chapterNo": 8,
+     "title": "排序",
+     "cardCount": 118,
+     "topicCount": 13
+    }
+   ]
+  },
+  "computer-organization": {
+   "name": "计算机组成原理",
+   "cardsTotal": 493,
+   "chaptersWithCards": 6,
+   "chaptersTotal": 7,
+   "chapters": [
+    {
+     "chapterNo": 1,
+     "title": "计算机系统概述",
+     "cardCount": 19,
+     "topicCount": 10
+    },
+    {
+     "chapterNo": 2,
+     "title": "数据的表示和运算",
+     "cardCount": 48,
+     "topicCount": 18
+    },
+    {
+     "chapterNo": 3,
+     "title": "存储系统",
+     "cardCount": 81,
+     "topicCount": 22
+    },
+    {
+     "chapterNo": 4,
+     "title": "指令系统",
+     "cardCount": 96,
+     "topicCount": 9
+    },
+    {
+     "chapterNo": 5,
+     "title": "中央处理器",
+     "cardCount": 144,
+     "topicCount": 16
+    },
+    {
+     "chapterNo": 6,
+     "title": "总线",
+     "cardCount": 105,
+     "topicCount": 8
+    },
+    {
+     "chapterNo": 7,
+     "title": "输入输出系统",
+     "cardCount": 0,
+     "topicCount": 10
+    }
+   ]
+  },
+  "operating-system": {
+   "name": "操作系统",
+   "cardsTotal": 875,
+   "chaptersWithCards": 5,
+   "chaptersTotal": 5,
+   "chapters": [
+    {
+     "chapterNo": 1,
+     "title": "操作系统概述",
+     "cardCount": 109,
+     "topicCount": 10
+    },
+    {
+     "chapterNo": 2,
+     "title": "进程管理",
+     "cardCount": 187,
+     "topicCount": 23
+    },
+    {
+     "chapterNo": 3,
+     "title": "内存管理",
+     "cardCount": 121,
+     "topicCount": 14
+    },
+    {
+     "chapterNo": 4,
+     "title": "文件管理",
+     "cardCount": 285,
+     "topicCount": 10
+    },
+    {
+     "chapterNo": 5,
+     "title": "输入输出管理",
+     "cardCount": 173,
+     "topicCount": 11
+    }
+   ]
+  },
+  "computer-network": {
+   "name": "计算机网络",
+   "cardsTotal": 434,
+   "chaptersWithCards": 6,
+   "chaptersTotal": 6,
+   "chapters": [
+    {
+     "chapterNo": 1,
+     "title": "计算机网络体系结构",
+     "cardCount": 45,
+     "topicCount": 12
+    },
+    {
+     "chapterNo": 2,
+     "title": "物理层",
+     "cardCount": 71,
+     "topicCount": 14
+    },
+    {
+     "chapterNo": 3,
+     "title": "数据链路层",
+     "cardCount": 112,
+     "topicCount": 20
+    },
+    {
+     "chapterNo": 4,
+     "title": "网络层",
+     "cardCount": 112,
+     "topicCount": 21
+    },
+    {
+     "chapterNo": 5,
+     "title": "传输层",
+     "cardCount": 59,
+     "topicCount": 12
+    },
+    {
+     "chapterNo": 6,
+     "title": "应用层",
+     "cardCount": 35,
+     "topicCount": 10
+    }
+   ]
+  }
+ }
+}
